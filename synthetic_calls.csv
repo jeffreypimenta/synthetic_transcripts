@@ -1,0 +1,3188 @@
+call_id,start_time,end_time,duration_sec,num_holds,agent_talk_time_sec,customer_talk_time_sec,transcript
+9aecdd8c-0674-45a9-afe8-33fa77bc58a4,2025-05-30 20:37:31,2025-05-30 20:41:26,235,0,151,84,"**Transcript of Customer Service Call**  
+**Date:** October 3, 2023  
+**Time:** 10:15 AM EST  
+
+---
+
+**Agent:** Thank you for calling HealthFirst Insurance, my name is Sarah. How can I assist you today?  
+
+**Member:** Hi, Sarah. This is John Smith. I’m a member, and I’d like to get some help with looking up a provider.  
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, can I please verify your account? Could you provide me with your date of birth and the last four digits of your Social Security number?  
+
+**Member:** Sure, my date of birth is July 12, 1985, and the last four digits of my SSN are 1234.  
+
+**Agent:** Thank you, John. Just a moment while I pull up your account… [**Hold**]  
+
+**Agent:** Thank you for your patience, John. I have your account pulled up now. How can I assist you with the provider lookup? Are you looking for a specific type of provider or a particular name?  
+
+**Member:** I’m looking for an orthopedic specialist in my area. I live in Phoenix, Arizona.  
+
+**Agent:** Got it! Let me check our network for orthopedic specialists in Phoenix. One moment, please. [**Hold**]  
+
+**Agent:** Thank you for holding. I found several orthopedic specialists in your area. There’s Dr. Emily Carson at Phoenix Ortho Clinic, and Dr. Alex Reid at Valley Bone & Joint. Both are in-network for your plan. Would you like their contact information?  
+
+**Member:** Yes, please!  
+
+**Agent:** Alright, here you go:  
+- **Dr. Emily Carson**  
+  Phoenix Ortho Clinic  
+  Phone: (602) 555-0178  
+
+- **Dr. Alex Reid**  
+  Valley Bone &"
+8efca73c-5885-4205-bbdb-52c95d5a4158,2025-06-03 09:22:31,2025-06-03 09:25:35,184,0,100,84,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthSecure Insurance, my name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John. I'm calling to check on the status of a claim I submitted last month.
+
+**Agent:** Of course, John! I can help you with that. To get started, can I please have your member ID number?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you. And for verification purposes, could you please confirm your date of birth?
+
+**Member:** It's March 15, 1985.
+
+**Agent:** Great, thank you for that information, John. Let me pull up your account and check the status of your claim. One moment please. *(Hold)*
+
+**[Hold for approximately 30 seconds]**
+
+**Agent:** Thank you for your patience, John. I have your information here. It looks like your claim for the medical procedure done on March 1st is currently in processing.
+
+**Member:** Processing? What does that mean? 
+
+**Agent:** It means that our claims department is reviewing the details of your claim to ensure everything is accurate and complete. Typically, this process takes about 7 to 10 business days.
+
+**Member:** I submitted it about three weeks ago. Is there something holding it up?
+
+**Agent:** I understand your concern. Let me check for any flags or notes on the claim. One moment, please. *(Hold)*
+
+**[Hold for approximately 20 seconds]**
+
+**Agent:** Thanks for holding, John. I see that there was a minor coding error on the claim submitted by your provider, which is causing the delay. We’ve reached out to them for clarification.
+
+**Member:** Oh no, that sounds frustrating. How long will that take?
+
+**Agent:** Typically, when we contact providers, they respond within 5 to 7 business days. Once we have the correct information,"
+bf42ad2e-79de-411f-bf6f-dd3accdf4e3f,2025-06-08 04:57:31,2025-06-08 05:01:53,262,1,170,50,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance, this is Jessica. How may I assist you today?
+
+**Member:** Hi Jessica, my name is Sarah Miller, and I have a question about my recent bill. 
+
+**Agent:** Of course, Sarah! I’d be happy to help you with that. Can I please have your member ID number to verify your account?
+
+**Member:** Yes, it’s 123-456-789.
+
+**Agent:** Thank you, Sarah. I’ll just take a moment to pull up your account… *[pause]* Okay, I have your account here. 
+
+**Member:** Great! So, I noticed that my bill is significantly higher this month, and I’m not sure why.
+
+**Agent:** I understand your concern. Let me check the details of your recent billing statement. Just one moment, please… *[pause]* 
+
+**Agent:** Thank you for your patience, Sarah. I see that this month’s bill includes a charge for a recent emergency room visit that was processed. 
+
+**Member:** Oh, I wasn't expecting that. I thought my deductible was met already.
+
+**Agent:** I can check that for you. It looks like you’ve met your deductible for this plan year, but the ER visit included some out-of-pocket expenses that are not covered by your deductible.
+
+**Member:** Really? Can you break that down for me?
+
+**Agent:** Certainly! The emergency room visit incurred charges for the facility fee and the physician’s services. Your plan covers 80% of the services after the deductible, but you are responsible for the remaining 20% plus any co-pays that apply.
+
+**Member:** That makes sense. I didn’t realize there would be additional costs. 
+
+**Agent:** No problem, Sarah! It can be confusing. Would you like me to help you understand your coverage better or explain any other charges?
+
+**Member:** Yes, could you explain what kind of"
+e92c3098-dfe7-4949-a2c4-41955caa8031,2025-05-25 22:42:31,2025-05-25 22:46:05,214,0,145,69,"**Transcript for Customer Service Call: Health Insurance Claim Status**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Smith. I’m calling to check on the status of my recent claim. 
+
+**Agent:** Of course, John. I’d be happy to help with that. Before we proceed, can I please verify your account? Can you provide your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure. My date of birth is July 14, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account. (pause) 
+
+**Agent:** Okay, I have your account here. I see that you submitted a claim for a doctor’s visit on October 1st. Is that correct?
+
+**Member:** Yes, that’s right.
+
+**Agent:** Great. Let me check the status of that claim for you. (hold) 
+
+**[HOLD MUSIC]**
+
+**Agent:** Thank you for holding, John. I appreciate your patience. The claim was processed and is currently under review. 
+
+**Member:** Under review? What does that mean exactly? 
+
+**Agent:** It means that our claims department is assessing the details to ensure everything is in order and that it's covered under your plan. Typically, this process takes about 5 to 7 business days, and we should have a decision soon.
+
+**Member:** Okay, so it hasn’t been denied or anything yet?
+
+**Agent:** That's correct. It has not been denied, but I can see that it’s still within the review timeline. If all goes well, you should receive an update by the end of next week.
+
+**Member:** Perfect! Will I get a notification by mail or email?
+
+**Agent:** You will receive an email notification"
+38b4e2a5-10bf-4dc9-8548-42c59c87b24c,2025-06-12 08:56:31,2025-06-12 08:59:48,197,2,78,85,"**Transcript of Customer Service Call**
+
+**Customer:**  
+*Dialing in*  
+""Hi, is this the customer service line for HealthSecure Insurance?""
+
+**Agent:**  
+""Hello! Thank you for calling HealthSecure Insurance. My name is Sarah. How can I assist you today?""
+
+**Customer:**  
+""Hi, Sarah. I’m looking to find a provider in my network. I want to make sure I stay within my plan options.""
+
+**Agent:**  
+""Absolutely, I can help you with that. Before we proceed, could I please have your member ID number for verification?""
+
+**Customer:**  
+""Sure, it's 123456789.""
+
+**Agent:**  
+""Thank you. One moment while I pull up your account… *pause* … Great! I see your account here. Could you also confirm your date of birth for security purposes?""
+
+**Customer:**  
+""Of course, it’s January 15, 1985.""
+
+**Agent:**  
+""Thank you for that information. Just a moment, please, while I check our provider database for you. *hold music*""
+
+**(Hold for approximately 30 seconds)**
+
+**Agent:**  
+""Thanks for holding! I’ve gathered the information you need. Can you tell me what type of provider you’re looking for? For example, a primary care physician, specialist, or something else?""
+
+**Customer:**  
+""I’m looking for a primary care physician.""
+
+**Agent:**  
+""Got it! What’s your zip code so I can find the closest providers to you?""
+
+**Customer:**  
+""I live in 90210.""
+
+**Agent:**  
+""Perfect! I found several primary care physicians in your area. Here are a few options: Dr. Jane Smith at HealthFirst Clinic, and Dr. John Doe at Family Wellness Center. Both are in-network for your plan.""
+
+**Customer:**  
+""Great! Can you tell me if they have availability for new patients?""
+
+**Agent:**  
+""Let me check"
+4825f22a-6b14-4040-befd-02cb7ce11fd6,2025-06-01 13:55:31,2025-06-01 13:59:49,258,1,126,117,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthSecure Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, this is John Miller. I need help with finding a provider in my network.
+
+**Agent:** Of course, John! I can help you with that. Before we proceed, can I please have your member ID number for verification?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you, John. One moment while I pull up your information. [**Hold music plays for 30 seconds**] Thank you for holding. I’ve got your information here. Can you confirm your date of birth for me?
+
+**Member:** Yes, it's March 15, 1985.
+
+**Agent:** Great! Thank you for verifying that information. Now, what type of provider are you looking for? For example, are you searching for a primary care physician, specialist, or something else?
+
+**Member:** I'm looking for a primary care physician. 
+
+**Agent:** Perfect! And do you have a specific location in mind, like a city or ZIP code?
+
+**Member:** Yes, I’m in Denver, so I’d prefer something close by.
+
+**Agent:** Let me check the network for primary care physicians in Denver. One moment, please. [**Hold music plays for 20 seconds**] Thanks for your patience, John. I found several providers in your area. 
+
+**Member:** Great! Can you tell me who they are?
+
+**Agent:** Absolutely! Here are a few options: 
+1. Dr. Emily Johnson – 123 Health St, Denver, CO 80202
+2. Dr. Michael Lee – 456 Wellness Ave, Denver, CO 80203
+3. Dr. Sarah Thompson – 789 Care Blvd, Denver, CO 80204
+
+All of these providers are in-network for your plan.
+
+**Member:** That’s perfect! Do you know"
+39ec8921-7726-423c-9d8f-c6b384c402cb,2025-05-25 17:25:31,2025-05-25 17:30:18,287,1,117,158,"**Transcript of Customer Service Call: Claim Status Inquiry**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is Lisa Johnson. I’m calling to check the status of my recent claim. 
+
+**Agent:** I’d be happy to help you with that, Lisa. Before we get started, can I please have your member ID number for verification?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you, Lisa. I see your member ID here. Can you also verify your date of birth for me?
+
+**Member:** Yes, it’s March 15, 1985.
+
+**Agent:** Great, thank you for that information. One moment while I pull up your claim details.  
+*(Hold)*
+
+**Agent:** Thank you for your patience, Lisa. I found your claim. It looks like it was submitted on October 10th and is currently in processing.
+
+**Member:** Do you know how long that usually takes? I was expecting to see it resolved by now.
+
+**Agent:** Typically, claims are processed within 7 to 14 business days, but it can sometimes take a bit longer depending on the complexity of the claim. Since yours was submitted just over a week ago, it should be processed soon.
+
+**Member:** Okay, that makes sense. Can you tell me if there’s anything that might be delaying it?
+
+**Agent:** I can check for any flags on your claim. One moment please.  
+*(Hold)*
+
+**Agent:** Thanks for holding, Lisa. I’ve reviewed your claim further, and it appears that there was a minor issue with the provider's documentation, which may have caused a slight delay. We’re currently in touch with them for clarification.
+
+**Member:** Oh, I see. Is there anything I need to do on my end?
+
+**Agent:** No action is required from you at this time. We’ll"
+f9593772-ce1e-4c2c-94d1-534733f613ee,2025-06-04 21:59:31,2025-06-04 22:03:18,227,3,95,60,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah. How can I help you today?
+
+**Member:** Hi, Sarah! My name is John Anderson, and I’m a member of HealthFirst. I need some help with finding a provider.
+
+**Agent:** I’d be happy to help you with that, John. Before we proceed, can I please have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Just a moment while I look up your information.  
+*(Hold music plays for a moment)*  
+**Agent:** Thank you for your patience, John. I see your account here. What type of provider are you looking for?
+
+**Member:** I’m looking for a primary care physician in the Seattle area.
+
+**Agent:** Great! Do you have any specific preferences, such as gender or languages spoken?
+
+**Member:** I would prefer a female doctor, and it would be a bonus if they spoke Spanish.
+
+**Agent:** Got it! Let me search for female primary care physicians in Seattle who speak Spanish.  
+*(Another brief hold)*  
+**Agent:** Thanks for holding, John. I found a few options for you. Here are two primary care physicians that meet your criteria: Dr. Maria Gonzalez at Evergreen Health and Dr. Elena Ramirez at Seattle Health Center. 
+
+**Member:** That’s great! Can you give me their contact information?
+
+**Agent:** Sure! Dr. Maria Gonzalez can be reached at (206) 555-0123, and Dr. Elena Ramirez's number is (206) 555-0456. Both practices are accepting new patients.
+
+**Member:** Perfect! Is there anything else I need to know before I make an appointment?
+
+**Agent:** Just one thing: make sure to check if they accept your specific plan. You can verify that by calling"
+6c3fd861-b264-4b31-8714-f46f8803bb4f,2025-06-20 01:19:31,2025-06-20 01:23:33,242,2,159,27,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah, how can I assist you today?
+
+**Member:** Hi, Sarah. This is John Smith, and my member ID is 123456789. I’m calling about a billing issue I noticed on my last statement.
+
+**Agent:** Hi, John! Thank you for providing your member ID. Before we proceed, can I please verify your date of birth for security purposes?
+
+**Member:** Sure, it’s March 15, 1985.
+
+**Agent:** Thank you, John. I see that your information is correct. How can I help you with your billing issue?
+
+**Member:** Well, I received my latest bill, and I noticed that I was charged for a doctor’s visit that I thought was covered. Can you help me understand why I’m being billed?
+
+**Agent:** Absolutely, let me take a look at your account and the specific charges. One moment please while I pull up the details. *[HOLD]*
+
+**Agent:** Thank you for holding, John. I have your billing details in front of me now. I see that the visit in question was on August 10th. It looks like it was billed as an out-of-network service, which is why you were charged.
+
+**Member:** I see. But I thought that the doctor was in-network. I verified this before the appointment.
+
+**Agent:** I understand your concern. Let me check with our provider network to confirm the doctor’s status. One moment please. *[HOLD]*
+
+**Agent:** Thank you for your patience, John. I’ve confirmed that the doctor is actually listed as out-of-network under your plan. Unfortunately, this means that your visit will incur higher charges.
+
+**Member:** That’s frustrating. Is there any way to appeal this charge or get it reprocessed as in-network?
+
+**Agent:** Yes, you do have the option to file an appeal."
+73254a98-8099-4dd2-ae4a-49e330bb553c,2025-05-31 18:14:31,2025-05-31 18:19:04,273,1,173,72,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthPlus Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I’m a member and I need some help looking up a provider in my network.
+
+**Agent:** I’d be happy to help you with that, John. Before we proceed, can I please have your member ID or the phone number associated with your account for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. One moment while I pull up your account. *(pause for a moment)* 
+
+**Agent:** Okay, I've got your account up. Just to confirm, can you please provide your date of birth?
+
+**Member:** Yes, it’s January 15, 1985.
+
+**Agent:** Great, thank you for confirming that information. How can I assist you with the provider lookup?
+
+**Member:** I’m looking for a primary care physician in the Chicago area. 
+
+**Agent:** Sure thing! Just to make sure I find the right match for you, do you have any specific preferences, like gender or specialty?
+
+**Member:** I’d prefer someone who is family medicine. Gender doesn’t matter to me.
+
+**Agent:** Perfect! Let me pull up the list of family medicine providers in Chicago for you. One moment please. *(hold)*
+
+**[Hold music plays for a brief moment]**
+
+**Agent:** Thanks for your patience, John. I found several family medicine providers in the Chicago area. 
+
+**Member:** Great! Can you give me a couple of names?
+
+**Agent:** Absolutely! Here are a few options:  
+1. Dr. Emily Carter, located at 123 Health St., Chicago, IL.  
+2. Dr. Michael Johnson, located at 456 Wellness Ave., Chicago, IL.  
+3. Dr. Lisa Nguyen, located at 789 Care Rd.,"
+71813825-52f0-46a1-b366-b6b4d1169131,2025-06-06 00:23:31,2025-06-06 00:28:00,269,0,142,127,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthSecure Insurance. My name is Lisa. How can I assist you today?
+
+**Member:** Hi Lisa, this is John Smith. I have a question about my benefits.
+
+**Agent:** Hello, John! I’d be happy to help you with that. Before we proceed, can I please have your Member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure! My Member ID is 123456789.
+
+**Agent:** Thank you, John. One moment please while I pull up your information. *[pause]*  
+
+**Agent:** Thank you for your patience. I see that you’re a member of our Silver Plan. What specific benefits are you inquiring about today?
+
+**Member:** I wanted to know if my plan covers physical therapy sessions. I might need a few after an injury.
+
+**Agent:** Let me check your coverage details for physical therapy. *[pause]* Yes, it looks like your plan does cover physical therapy sessions. You are allowed up to 20 sessions per calendar year, and you will only need a copayment of $30 per visit.
+
+**Member:** That’s great to hear! Do I need a referral from my primary doctor, or can I just schedule the sessions directly?
+
+**Agent:** For your Silver Plan, you will need a referral from your primary care physician. Once you have that referral, you can schedule your sessions with any in-network physical therapist.
+
+**Member:** Understood. Is there a way to find out which physical therapists are in-network?
+
+**Agent:** Absolutely! You can visit our website at www.healthsecure.com or call our provider hotline. I can also provide you with some names right now if you’d like.
+
+**Member:** That would be helpful! 
+
+**Agent:** Sure thing! Just a moment, let me look that up for you. *[pause]* Alright, here are a few in-network physical"
+5fa798fb-0b25-48d6-8e71-93967ca16c16,2025-06-07 17:34:31,2025-06-07 17:37:52,201,0,128,73,"**Transcript of Customer Service Call – U.S. Health Insurance Billing Inquiry**
+
+**Ring…Ring…**
+
+**Agent:** Thank you for calling HealthSure Insurance. This is Jessica speaking. How can I assist you today?
+
+**Member:** Hi Jessica, my name is John Smith. I’m calling because I have a question about my latest bill. 
+
+**Agent:** Hello, John! I’d be happy to help you with that. Before we dive in, could I please verify some information? Can you provide me with your member ID number?
+
+**Member:** Sure, it’s 987654321.
+
+**Agent:** Thank you, John. And can you also confirm your date of birth?
+
+**Member:** Yes, it’s January 15, 1985.
+
+**Agent:** Great, thank you for that information! Let me take a moment to pull up your account. One moment please. 
+
+**(Hold)**
+
+**[Hold Music Plays]**
+
+**Agent:** Thanks for your patience, John. I’ve got your account pulled up. I see here that there was a discrepancy in your last billing statement related to your recent claim. Can you tell me what the specific issue is?
+
+**Member:** Sure! I was charged a higher deductible than I expected. I thought I had already met my deductible for this year.
+
+**Agent:** I understand your concern. Let me check the claims associated with your account to clarify this for you. 
+
+**(Hold)**
+
+**[Hold Music Plays]**
+
+**Agent:** Thanks for holding, John. I see that you had a claim processed last month, but it looks like there was a timing issue that caused the deductible to appear higher on your bill. It seems the claim was submitted before your previous deductible was fully applied.
+
+**Member:** So, what does that mean for my bill? Am I going to be charged this amount again next month?
+
+**Agent:** No, you shouldn’t be charged the higher amount again. I’ll go"
+7e30ca75-151d-4e50-9eee-127fa49d123f,2025-06-15 23:43:31,2025-06-15 23:46:54,203,0,126,77,"**Transcript of Customer Service Call: Provider Lookup Inquiry**
+
+**Agent:** Thank you for calling HealthCare Plus. My name is Lisa. How can I assist you today?
+
+**Member:** Hi Lisa, I’m John, and I’d like to know how I can find a provider in my area that accepts my health insurance plan.
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we get started, can I please verify your membership details? Could you provide your member ID and date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is April 15, 1985.
+
+**Agent:** Thank you, John. Let me take a moment to pull up your information. *[Pause for a moment]* Okay, I’ve found your account. You are enrolled in the Silver Plan, correct?
+
+**Member:** That’s right.
+
+**Agent:** Great! Now, just so you know, we have a provider lookup tool available online that you can use anytime. Would you like me to guide you through that process?
+
+**Member:** Yes, that sounds good. But I’d also like to know if there are any providers in my area that you can check for me right now.
+
+**Agent:** I can definitely do that! Can you please provide me your zip code for the provider search?
+
+**Member:** Sure, it’s 90210.
+
+**Agent:** Thank you! Just a moment while I search for providers in that area. *[Hold]*
+
+***[Music on hold]*
+
+**Agent:** Thank you for your patience, John. I found several providers in the 90210 area that accept your Silver Plan. You have options like Dr. Smith's Family Practice, which is located at 123 Main St., and the Westside Medical Center, which is a bit further but has great reviews.
+
+**Member:** That’s helpful! Can you tell me if they have specific specialties?
+
+**"
+7771ad66-601a-408e-900b-6c3d12a3bb1d,2025-05-25 06:21:31,2025-05-25 06:25:57,266,0,116,150,"**Transcript: Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I have a question about my benefits.
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, could you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure. My date of birth is June 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. Just a moment while I pull up your information. [**HOLD**]
+
+**Agent:** Thank you for your patience, John. I have your account here. How can I assist you with your benefits today?
+
+**Member:** I wanted to know if my plan covers physical therapy sessions. I injured my back last month.
+
+**Agent:** I’m sorry to hear about your injury, John. Let me check your benefits for physical therapy. Just a moment, please. [**HOLD**]
+
+**Agent:** Thanks for holding, John. Yes, your plan does cover physical therapy. You have a total of 20 visits per calendar year, and you’ll need a referral from your primary care physician to start the sessions.
+
+**Member:** That’s great! Do I have to pay a copay for each visit?
+
+**Agent:** Yes, there is a copay of $25 for each physical therapy session. Would you like me to help you find a list of in-network providers?
+
+**Member:** Yes, that would be really helpful. 
+
+**Agent:** I can send you a list of in-network providers via email. Can I use the email address we have on file for you?
+
+**Member:** Yes, that’s fine. It’s john.thompson@email.com.
+
+**Agent:** Perfect! I’ll send that to you right"
+e445a419-f620-4971-89a4-b117a7de3912,2025-05-28 14:52:31,2025-05-28 14:56:53,262,2,151,81,"**Transcript of Customer Service Call: Health Insurance Benefits Inquiry**
+
+**Agent:** Thank you for calling HealthFirst Insurance, this is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith, and I'm a member of your health insurance plan. I have a question about my benefits.
+
+**Agent:** Hi John! I'm happy to help you with that. Before we dive in, can I please have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure! My member ID is 123456789.
+
+**Agent:** Thank you, John. One moment while I pull up your account. [Pause for a moment] Okay, I’ve got your information here. Now, what specific benefits would you like to inquire about?
+
+**Member:** I want to know if my plan covers chiropractic services. I’ve been experiencing some back pain and think I might need to see a chiropractor.
+
+**Agent:** Let me check that for you. One moment, please. [HOLD]
+
+**Agent:** Thanks for holding, John. I’ve confirmed that your plan does cover chiropractic services. You’re eligible for up to 10 visits per calendar year with a copayment of $25 per visit.
+
+**Member:** That’s great to hear! Do I need a referral to see a chiropractor, or can I just schedule an appointment directly?
+
+**Agent:** For your plan, you do not need a referral. You can schedule an appointment directly with any chiropractor who is in-network.
+
+**Member:** Perfect! And how can I find out which chiropractors are in-network?
+
+**Agent:** You can visit our website and use our provider search tool. Just enter your location and select ""chiropractor"" from the list of specialties. Alternatively, I can provide you with a few names if you’d like!
+
+**Member:** That would be helpful, thank you!
+
+**Agent:** Certainly! Let me pull up some options for you."
+459d2040-d3d6-4c05-ab87-e2af7e892562,2025-06-06 17:55:31,2025-06-06 17:58:57,206,3,128,36,"**Transcript: Customer Service Call for Health Insurance Provider Lookup**
+
+**[Call Begins]**
+
+**Agent:** Thank you for calling HealthSure Insurance, this is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I’m looking for information on how to find a provider in my network.
+
+**Agent:** Hi John! I’d be happy to help you with that. First, I need to verify some of your information. Can I have your member ID number, please?
+
+**Member:** Sure, it's 123456789.
+
+**Agent:** Thank you, John. And could you please verify your date of birth?
+
+**Member:** Of course, it’s March 15, 1985.
+
+**Agent:** Great, thank you for that! One moment while I pull up your account… [**Hold**] 
+
+**[Hold music plays for 30 seconds]**
+
+**Agent:** Thank you for your patience, John! I have your account information now. 
+
+**Member:** No problem, thanks for checking!
+
+**Agent:** So, to find a provider in your network, you can use our website, or I can guide you through the steps to look one up right now. Which would you prefer?
+
+**Member:** I’d love to do it over the phone, please.
+
+**Agent:** Absolutely! Can you tell me what type of provider you’re looking for? For example, a primary care physician, specialist, or something else?
+
+**Member:** I need a primary care physician.
+
+**Agent:** Perfect! I’ll need your zip code to find the nearest providers. 
+
+**Member:** It's 90210.
+
+**Agent:** Thank you! Let me look that up for you… [**Hold**] 
+
+**[Hold music plays for 20 seconds]**
+
+**Agent:** Thanks for holding, John! I found several primary care physicians in your area. 
+
+**Member:** Great! What are their names?
+
+**Agent"
+a6e5a5c0-7032-4f07-84b2-6026d64c4ff4,2025-06-12 20:50:31,2025-06-12 20:55:02,271,0,116,155,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Doe, and I’m calling to check the status of a claim I submitted last month.
+
+**Agent:** Absolutely, John. I’d be happy to help you with that. For verification purposes, can you please provide me with your member ID?
+
+**Member:** Sure! My member ID is 123456789.
+
+**Agent:** Thank you, John. I’ll also need to confirm your date of birth for security. Can you provide that for me?
+
+**Member:** It’s January 15, 1985.
+
+**Agent:** Perfect, thank you for that information. One moment while I pull up your claim details. *[Hold music plays]*
+
+**Agent:** Thank you for your patience, John. I have your claim details here. You submitted a claim on September 10th for a visit to your primary care physician, correct?
+
+**Member:** Yes, that’s correct.
+
+**Agent:** I see that the claim is currently in processing and is expected to be completed within the next 7 to 10 business days. It looks like there were a few additional documents needed. 
+
+**Member:** Oh, I wasn’t aware of that. What documents do you need?
+
+**Agent:** We require a summary of the services provided during your visit. You can send that to us via our online portal or fax it to the number listed on your claim form.
+
+**Member:** I can do that. Is there a deadline for submitting those documents?
+
+**Agent:** Yes, if you could submit the documents within the next 30 days, that would ensure your claim gets processed without any delays.
+
+**Member:** Got it! I’ll make sure to send those over right away.
+
+**Agent:** Great! Once we receive the documents, we’ll process your claim and you should receive an"
+d37ec36f-78ff-4565-871d-845e26b773d7,2025-05-28 01:45:31,2025-05-28 01:49:24,233,0,108,125,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthWise Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Smith, and I have a question about my benefits.
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we proceed, can I please verify some information? Can you provide me with your member ID number?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you, John. And could you please confirm your date of birth?
+
+**Member:** It's January 15, 1985.
+
+**Agent:** Great! Thank you for that information. Let me pull up your account. One moment, please. *[Hold]*
+
+**Member:** Okay. 
+
+**Agent:** Thank you for your patience, John. I have your information here. What specific benefits would you like to inquire about today?
+
+**Member:** I wanted to know if my plan covers physical therapy sessions. I recently hurt my back and might need some treatments.
+
+**Agent:** Yes, your plan does cover physical therapy. You have a total of 12 sessions per calendar year with a copay of $25 per visit. 
+
+**Member:** That’s good to hear. Do I need a referral from my primary doctor to get started?
+
+**Agent:** Yes, you will need a referral for physical therapy. You can obtain that from your primary care physician. Once you have the referral, you can schedule your sessions with an in-network provider.
+
+**Member:** Got it. And how can I find out which providers are in-network for physical therapy?
+
+**Agent:** You can easily find that information on our website. Just go to the “Find a Provider” section, and you can filter by specialty, including physical therapy. You can also call our provider services line if you prefer to speak to someone.
+
+**Member:** That sounds easy. Is there anything else I"
+6881576f-f407-4a2e-afea-20778f71d47f,2025-05-24 12:28:31,2025-05-24 12:33:09,278,1,139,117,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Jamie speaking. How can I assist you today?
+
+**Member:** Hi Jamie, my name's Sarah Thompson. I’m a member and I need help with finding a provider in my area.
+
+**Agent:** Of course, Sarah! I’d be happy to help you with that. Before we proceed, can I please have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, Sarah. One moment while I pull up your account… [Pause] Thank you for your patience. I see that you’re currently enrolled in our HealthSecure Gold plan. 
+
+**Member:** Yes, that’s right!
+
+**Agent:** Great! What type of provider are you looking for? Is it a primary care physician, specialist, or something else?
+
+**Member:** I’m looking for a primary care physician. I moved recently and I’m not sure who to see.
+
+**Agent:** I can help you with that. Could you please provide me with your zip code?
+
+**Member:** It’s 90210.
+
+**Agent:** Thank you! Please hold for just a moment while I search for available primary care physicians in your area. [Hold Music Plays]
+
+**Agent:** Thanks for holding, Sarah! I found several primary care providers near the 90210 area. The first one is Dr. Emily Carter, located at 123 Main St., and she’s accepting new patients. 
+
+**Member:** That sounds good! Do you have her contact number?
+
+**Agent:** Yes, her office number is (555) 345-6789. Would you like me to provide you with a couple more options?
+
+**Member:** Yes, please!
+
+**Agent:** Alright, another option is Dr. John Smith, who is at 456 Elm St. His phone number is (555)"
+30574abf-a015-4b9a-8995-55aad7f4eb28,2025-06-01 00:25:31,2025-06-01 00:28:39,188,2,129,9,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthSecure Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Smith. I’m calling to check the status of a claim I submitted last month.
+
+**Agent:** Hi John! I’d be happy to help you with that. First, I need to verify some information. Can you please provide me with your member ID?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Can you also confirm your date of birth for me?
+
+**Member:** Yes, it’s April 15, 1985.
+
+**Agent:** Great! Thank you for that information. One moment while I pull up your claim details.  *[Hold music plays]*
+
+**Agent:** Thank you for your patience, John! I have your claim information here. 
+
+**Member:** No problem. What’s the status?
+
+**Agent:** Your claim, submitted on September 15th, is currently in processing. It was received on the 17th and is expected to be finalized by next week.
+
+**Member:** Okay, so it’s still in processing. Is there any reason for the delay?
+
+**Agent:** It appears there was a need for additional documentation from your healthcare provider. However, I see that it has been received and is being reviewed.
+
+**Member:** That makes sense. Will I receive a notification once it’s finalized?
+
+**Agent:** Yes, you will receive an email notification once the claim is processed, and you can also check its status through our online member portal.
+
+**Member:** Perfect. Thank you for the clarification. Is there anything else I should be aware of?
+
+**Agent:** Just make sure to keep an eye on your email for any updates. If you have further questions, you’re always welcome to call us back or use the portal for detailed information.
+
+**Member:** I appreciate your help"
+59d08140-c45c-4e2a-8c6a-036a8a91c66a,2025-05-29 04:52:31,2025-05-29 04:56:11,220,1,152,32,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthCare Plus. This is Sarah speaking. How may I assist you today?
+
+**Member:** Hi Sarah, this is John Anderson. I’m calling because I have a question about my latest bill. 
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, can I please verify some information? Could you provide me with your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is July 15, 1985, and the last four digits of my SSN are 1234.
+
+**Agent:** Thank you, John. One moment while I pull up your account. *(pause for a few moments)* Alright, I have your account here. I see that your latest bill is higher than usual. Can you tell me what specific charges you’re concerned about?
+
+**Member:** Yes, I see a charge for $300 for an emergency room visit that I didn’t make. I was in the ER last month, but I thought my insurance would cover it fully.
+
+**Agent:** Let me take a closer look at that charge. One moment please. *(hold music plays for about 30 seconds)*
+
+**Agent:** Thank you for your patience, John. I see the emergency room visit charge, and it appears that it was processed as an out-of-network visit. That’s why the charge wasn’t fully covered.
+
+**Member:** Oh, I didn’t realize that. I thought the hospital was in-network.
+
+**Agent:** I understand how frustrating that can be. It looks like the facility is not in our network, which resulted in a higher out-of-pocket cost. Would you like me to help you find an in-network provider for any future visits?
+
+**Member:** Yes, that would be really helpful. 
+
+**Agent:** Great! I can send you a list of in-network providers in your area"
+748694e9-87ec-4458-8d59-54baab922552,2025-06-22 15:12:31,2025-06-22 15:16:51,260,1,136,112,"**Transcript of Health Insurance Customer Service Call**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Sarah speaking. How may I assist you today?
+
+**Member:** Hi Sarah, I’m John Thompson. I’d like to know how to look up providers who accept my health insurance.
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, I need to verify some information to ensure your privacy. Can you please provide your member ID number?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you, John. And can you also confirm your date of birth?
+
+**Member:** It’s April 15, 1985.
+
+**Agent:** Great, thank you for that information. Just a moment while I pull up your account. *[Hold]*
+
+**(Music plays for a moment)**
+
+**Agent:** Thank you for your patience, John. I have your account pulled up now. 
+
+**Member:** No problem at all!
+
+**Agent:** Alright, to look up providers, you can visit our website and use the “Find a Provider” tool. Do you have access to the internet right now?
+
+**Member:** Yes, I do.
+
+**Agent:** Perfect! If you go to our homepage at www.healthsecure.com, you’ll see a tab labeled “Find a Provider” in the main menu. Click on that, and it will guide you through selecting your plan type and location. 
+
+**Member:** Okay, I see the tab. What do I do after that?
+
+**Agent:** After you click on “Find a Provider,” you’ll be prompted to select your specific health plan from a dropdown menu. Once you do that, enter your zip code, and it will show you a list of in-network providers near you.
+
+**Member:** That sounds simple enough. Is there a way to filter by specialty, like if I’m looking for a primary care doctor?
+
+**Agent"
+9d2297b4-cefb-4e77-ad31-c70978b3db13,2025-06-13 20:46:31,2025-06-13 20:50:32,241,3,134,-7,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Davis. I have a question about my benefits.
+
+**Agent:** Hi, John! I’d be happy to help you with that. Can I please verify your identity? Could you provide me with your member ID number and the date of birth?
+
+**Member:** Sure! My member ID is 123456789 and my date of birth is January 15, 1985.
+
+**Agent:** Thank you, John. Just a moment while I pull up your information. *(pause)* 
+
+**Agent:** Alright, I have your account here. How can I assist you with your benefits today?
+
+**Member:** I’m trying to understand what my plan covers for specialist visits. I believe I have a copay, but I’m not sure how much it is.
+
+**Agent:** I can help with that! Let me check the details of your specific plan. One moment, please. *(hold music)*
+
+**Member:** Sure, no problem.
+
+**Agent:** Thank you for holding, John. I’ve got the information for you. For specialist visits, your plan has a copay of $40 per visit. 
+
+**Member:** Okay, great! And is there a limit on how many visits I can have in a year?
+
+**Agent:** Yes, you’re allowed up to 12 specialist visits per calendar year under your plan. After that, you would need pre-authorization for any additional visits.
+
+**Member:** Got it! That’s really helpful. What if I need to go to a specialist outside of the network?
+
+**Agent:** If you go outside of the network, your coverage will be reduced, and you’ll have a higher copay. It’s important to check if the specialist is in-network to save on your out-of-pocket costs.
+
+**Member:** Understood"
+c283c8b9-b8c5-4056-8372-cb37a528669b,2025-06-07 13:08:31,2025-06-07 13:11:47,196,0,94,102,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthPlus Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I’m a member, and I need help with finding a provider in my area.
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, can I please verify some information? Could you provide me with your date of birth and member ID?
+
+**Member:** Sure! My date of birth is July 15, 1985, and my member ID is 123456789.
+
+**Agent:** Thank you for that information, John. Just a moment while I pull up your account. *(pause)* 
+
+**Agent:** Great! I see your account here. Can you please tell me what type of provider you’re looking for? For example, a primary care physician, specialist, or something else?
+
+**Member:** I’m looking for a primary care physician. My last doctor retired, and I need to establish care with someone new.
+
+**Agent:** I understand. What’s your zip code, so I can find providers that are closest to you?
+
+**Member:** It’s 90210.
+
+**Agent:** Thank you! Just one moment while I search for primary care physicians in that area. *(pause)* 
+
+**Agent:** Alright, John, I found several primary care physicians in the 90210 area. Do you have a preference for gender or any specific specialties?
+
+**Member:** No specific preference, but I would like someone who is accepting new patients.
+
+**Agent:** I have a few options for you. Dr. Emily Johnson is accepting new patients and has great reviews. She’s located at 123 Maple Avenue. There’s also Dr. Mark Chen, who’s at 456 Oak Street, and he’s also accepting new patients. Would either of those work for you?
+
+**Member:** I think I’d prefer Dr"
+b3dc8241-ff74-4162-87d5-084b7c48e6fd,2025-06-18 18:38:31,2025-06-18 18:42:51,260,3,151,-62,"**Transcript of Customer Service Call: Health Insurance Provider Lookup**
+
+**Agent:** Thank you for calling HealthWise Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Roberts. I need help with looking up a healthcare provider in my network.
+
+**Agent:** I’d be happy to help you with that, John! Before we proceed, can I please verify your membership details? Could you provide me with your member ID and the date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is January 15, 1980.
+
+**Agent:** Thank you, John. One moment while I pull up your information. [**Hold**] 
+
+**Agent:** Thank you for holding. I have your account information here. How can I assist you with the provider lookup? Are you looking for a specific type of provider or a particular specialty?
+
+**Member:** Yes, I’m looking for a primary care physician in my area, specifically in the downtown Los Angeles area.
+
+**Agent:** Great! Let me check our network for primary care physicians located in downtown Los Angeles. Can you please confirm your zip code?
+
+**Member:** Sure! It’s 90012.
+
+**Agent:** Thank you! One moment while I find that information for you. [**Hold**]
+
+**Agent:** Thanks for your patience, John. I found several primary care physicians in the downtown Los Angeles area that are in your network. Would you like their names and contact information?
+
+**Member:** Yes, please!
+
+**Agent:** Alright, here are a couple of options:  
+1. Dr. Emily Chen, located at 123 Main St. Her phone number is (555) 123-4567.  
+2. Dr. Mark Johnson, located at 456 Oak St. You can reach him at (555) 987-6543.
+
+**Member:** Perfect, thank you! Do I"
+ab46baca-42f1-4bad-b77c-49bb0b246384,2025-06-06 13:43:31,2025-06-06 13:47:28,237,1,147,62,"**Call Transcript: Health Insurance Customer Service**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I have a question about my recent billing statement. 
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, could you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure! My date of birth is October 12, 1985, and the last four digits of my SSN are 1234.
+
+**Agent:** Thank you for that information, John. Just a moment while I pull up your account. (pause) 
+
+**Agent:** Okay, I have your account pulled up. I see that there’s a billing issue on your statement. Can you please specify what exactly is concerning you?
+
+**Member:** Yes, I was charged a higher premium than I expected for this month. I thought I was on a fixed plan.
+
+**Agent:** I understand your concern, John. Let me check the details of your plan and the charges. (hold) 
+
+**Agent:** Thank you for your patience, John. I see that your premium increased this month due to an adjustment in your coverage. It looks like there was a change in your deductible that may not have been communicated clearly.
+
+**Member:** I wasn’t informed about that change. Is there a way to get this resolved or at least get an explanation?
+
+**Agent:** Absolutely! I can provide you with a detailed explanation of the coverage changes and ensure that any discrepancies are corrected. Would you like me to send you a summary of the changes via email?
+
+**Member:** Yes, that would be great. Please send it to my email: johnsmith@email.com.
+
+**Agent:** Got it! I’ll send that to you right away. In the meantime, I can also adjust your next billing statement to reflect"
+3cac4b32-ded7-494f-926d-508c764b3863,2025-06-02 02:06:31,2025-06-02 02:10:41,250,2,163,27,"**Transcript of Customer Service Call - U.S. Health Insurance Member Inquiry**
+
+**Agent:** Thank you for calling HealthSmart Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I have a question regarding my benefits.
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, can I please verify some information? Can you provide me with your member ID number and your date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is April 15, 1985.
+
+**Agent:** Thank you, John. One moment while I pull up your account...  [pause for a moment]  Alright, I have your account information here. How can I assist you with your benefits today?
+
+**Member:** I recently visited my doctor for a check-up, and I’m not sure what my coverage is for that. Can you tell me if that’s fully covered?
+
+**Agent:** Absolutely, I can check that for you. Just to clarify, was this a preventive check-up or a regular office visit?
+
+**Member:** It was a preventive check-up.
+
+**Agent:** Great! Preventive check-ups are typically covered 100% under your plan. However, let me confirm that there are no additional requirements or conditions. Please hold for just a moment.  [hold music plays]
+
+**Agent:**  [after hold] Thank you for your patience, John. I’ve confirmed that your preventive check-up is indeed fully covered. You won’t have any out-of-pocket costs for this visit as long as you visited an in-network provider.
+
+**Member:** That's good to hear! I was worried I might have to pay something.
+
+**Agent:** I completely understand! It’s always good to double-check. Is there anything else you’d like to know about your benefits?
+
+**Member:** Yes, actually. I also wanted to"
+b2d287a4-16dd-49d6-aa26-45b36912a476,2025-06-09 14:43:31,2025-06-09 14:46:47,196,3,137,-73,"**Transcript: Customer Service Call - Billing Inquiry**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Melissa speaking. How can I assist you today?
+
+**Member:** Hi, Melissa. My name is John Roberts, and I'm calling because I have a question about my most recent bill. 
+
+**Agent:** Of course, John! I’d be happy to help you with that. Can I start by verifying your account? Could you please provide me with your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure! My date of birth is March 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account... (pause) Alright, I have your account here. I see that your billing statement shows a charge for a service that was not covered. Could you specify which part of the bill you’re concerned about?
+
+**Member:** Yes, it looks like I was charged for a specialist visit that I thought was covered under my plan. 
+
+**Agent:** I understand. Let me take a closer look at the claim for that visit. One moment, please. *[Hold]*
+
+**(On Hold Music)**
+
+**Agent:** Thank you for your patience, John. I’ve reviewed the claim, and it appears that the visit was processed incorrectly due to a coding error. 
+
+**Member:** Oh, I see. So, what happens next?
+
+**Agent:** I will submit a request for a re-evaluation of the claim and ensure that the charge is corrected. This process typically takes about 7 to 10 business days. 
+
+**Member:** That sounds good. Will I receive a confirmation once it’s done?
+
+**Agent:** Yes, you will receive an email confirmation once the claim is re-evaluated. Additionally, if there are any changes to your billing statement, it will reflect on"
+a3894497-2c08-40c1-8ef1-80e55cb10f5e,2025-06-16 15:31:31,2025-06-16 15:34:33,182,3,102,-22,"**Transcript of Customer Service Call:**
+
+**Customer Service Agent (CSA):** Thank you for calling HealthCare Plus! This is Emily. How can I assist you today?
+
+**Member:** Hi Emily, my name is Sarah Johnson. I'm calling to ask about my benefits coverage, specifically for physical therapy.
+
+**CSA:** Hi Sarah! I’d be happy to help you with that. Before we get started, can I please verify your identity? Could you provide me with your member ID number or the last four digits of your Social Security number?
+
+**Member:** Sure, my member ID is 6789-1234.
+
+**CSA:** Thank you, Sarah. One moment while I pull up your account. (pause) 
+
+*Please hold for just a moment while I access your information.* 
+
+**Member:** No problem, take your time.
+
+*(Hold music plays for a few moments)*
+
+**CSA:** Thank you for your patience, Sarah! I have your account pulled up now. I see that you’re enrolled in our Silver Plan. You have coverage for physical therapy, but it looks like you need a referral from your primary care physician before starting treatment. 
+
+**Member:** Oh, I didn’t realize I needed a referral. How do I go about getting that?
+
+**CSA:** You just need to schedule an appointment with your primary care physician, and during that visit, they can evaluate your needs and provide a referral to a physical therapist. Once you have the referral, you can choose a physical therapy provider within our network.
+
+**Member:** That makes sense. How many sessions am I covered for, and do I need to pay anything out of pocket?
+
+**CSA:** Under your Silver Plan, you’re covered for up to 20 sessions of physical therapy per calendar year. You will have a copay of $30 per visit, but after you meet your deductible, your copay may reduce.
+
+**Member:** Okay, thank you for explaining that! Also, can you tell"
+23e2a5c7-1ce3-4853-ab58-e48982ff2bd0,2025-06-06 08:57:31,2025-06-06 09:01:04,213,1,94,107,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance! My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I have a question about my recent bill. 
+
+**Agent:** Hi John! I’d be happy to help you with that. Can I please verify your account by asking for your policy number?
+
+**Member:** Sure, my policy number is 123456789.
+
+**Agent:** Thank you, John. Can you also provide me with your date of birth for verification?
+
+**Member:** Of course, it's March 15, 1985.
+
+**Agent:** Great! Thank you for verifying your information. Now, what seems to be the issue with your billing?
+
+**Member:** Well, I received my bill last week, and I noticed that there are some charges that I don’t understand. It looks like I was billed for a service I didn’t receive.
+
+**Agent:** I’m sorry to hear that. Let me pull up your billing information and take a closer look. One moment, please. *[HOLD]*
+
+**[Hold music plays for 30 seconds]**
+
+**Agent:** Thank you for your patience, John. I see the charges you’re referring to. It seems there was an error in processing your claim for your last doctor’s visit. 
+
+**Member:** That’s what I thought! So, what happens now?
+
+**Agent:** I will submit a correction request on your behalf today. It should take about 7-10 business days for the claim to be reviewed, and I’ll make sure to follow up with you once I have an update.
+
+**Member:** That sounds good. Will I see the corrected amount reflected in my next bill?
+
+**Agent:** Yes, once the claim is processed correctly, it will adjust your balance and any necessary refunds will be issued in your next billing cycle.
+
+**Member:** Awesome! I appreciate your help with this.
+
+"
+06dda5f1-d890-46af-89db-018492edae84,2025-06-06 11:17:31,2025-06-06 11:20:45,194,2,106,6,"**Transcript of a Customer-Service Call**
+
+**Agent:** Thank you for calling HealthWise Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi, Sarah! My name is John Matthews, and I have a question about my benefits. 
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we get started, can I please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure! My date of birth is July 15, 1985, and the last four digits are 1234.
+
+**Agent:** Thank you for that information, John. Just a moment while I pull up your account. *[Pause for processing]* 
+
+**Agent:** Great, I have your account here. How can I assist you with your benefits today?
+
+**Member:** I wanted to ask about coverage for physical therapy. I was recently referred by my doctor, and I’m not sure what my plan covers.
+
+**Agent:** Absolutely, let me check your plan details regarding physical therapy coverage. *[Hold]* 
+
+*[Hold music plays for approximately 30 seconds]*
+
+**Agent:** Thank you for your patience, John! I’m back. I see that your plan covers physical therapy with a co-pay of $30 per visit. You have a limit of 20 visits per year. 
+
+**Member:** That sounds good. Do I need a referral for every visit?
+
+**Agent:** Yes, you will need a referral from your primary care physician for each physical therapy visit to ensure coverage.
+
+**Member:** Okay, I understand. Also, are there any specific physical therapy providers that I need to use?
+
+**Agent:** Yes, we do have a network of preferred providers. I can send you a list of in-network physical therapists in your area if you’d like.
+
+**Member:** That would be really helpful, thank you!
+
+**Agent:** No problem! I’ll email that list to"
+a5edc0d4-c40c-4b8c-b6f7-bb8f9f28d7ef,2025-06-11 23:49:31,2025-06-11 23:54:19,288,1,127,117,"**Transcript of Customer Service Call: Provider Lookup Inquiry**
+
+**Agent:** Thank you for calling HealthWise Insurance. My name is Lisa. How can I assist you today?
+
+**Member:** Hi Lisa, my name is John Evans. I’m trying to find a provider in my area that accepts my plan. 
+
+**Agent:** Absolutely, John! I’d be happy to help you with that. Before we proceed, can I have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account. 
+
+*(Hold music plays for 30 seconds)*
+
+**Agent:** Thank you for holding, John. I’ve got your information here. Can you please confirm your date of birth for me?
+
+**Member:** Of course, it's January 15, 1985.
+
+**Agent:** Great, thank you for that. Now, could you tell me what type of provider you’re looking for? For example, is it a primary care physician, a specialist, or something else?
+
+**Member:** I’m looking for a primary care physician. I live in Springfield.
+
+**Agent:** Perfect! Let me check for primary care physicians in the Springfield area who accept your plan. 
+
+*(Hold music plays for 20 seconds)*
+
+**Agent:** Thanks for your patience, John. I found several primary care physicians in your area who are in-network. Would you like me to provide you with their names and contact information?
+
+**Member:** Yes, please!
+
+**Agent:** Alright, here are a few options: 
+
+1. **Dr. Emily Carter** - Phone: (555) 123-4567  
+   Address: 123 Maple St, Springfield
+
+2. **Dr. David Smith** - Phone: (555) 987-6543  
+   Address: 456 Oak Ave, Springfield
+
+3. **"
+2176430b-20fe-4cb3-ae15-9be9c90542c2,2025-06-10 06:27:31,2025-06-10 06:31:49,258,0,154,104,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthSecure Insurance. My name is Lisa. How can I assist you today?
+
+**Member:** Hi Lisa, this is John Smith. I’m calling because I have a question about my billing statement. 
+
+**Agent:** Hello, John! I’d be happy to help you with that. Before we proceed, can I have your member ID number or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123-456-7890.
+
+**Agent:** Thank you for that, John. Just a moment while I pull up your account. *(short pause)* Okay, I have your account information. What specific issue are you experiencing with your billing statement?
+
+**Member:** I noticed that I was charged for two months of premium instead of one. I believe I made my payment for last month already.
+
+**Agent:** I see where that could be a concern. Let me take a closer look at your billing history. *(short pause)* I appreciate your patience. It looks like there was a system error that charged you an extra month’s premium. 
+
+**Member:** Oh, really? I thought I was just missing something.
+
+**Agent:** I understand how that can be confusing. I’m really sorry for the inconvenience. The good news is that we can issue a refund for that extra charge. Would you like me to proceed with that?
+
+**Member:** Yes, please! That would be great.
+
+**Agent:** Perfect! I’ll initiate the refund process right now. It usually takes 3 to 5 business days to reflect in your account. Is there anything else I can help you with today?
+
+**Member:** That’s all for now. Thank you for sorting that out so quickly!
+
+**Agent:** You’re very welcome, John. Is there anything else you want to ask or clarify?
+
+**Member:** No, I think that’s it. Just to confirm, I"
+2af284f0-7bc9-4112-931d-cf22e7fb97e0,2025-05-28 21:48:31,2025-05-28 21:52:28,237,0,139,98,"**Customer Service Call Transcript**
+
+**Agent**: Thank you for calling HealthSecure Insurance. This is Sarah. How can I assist you today?
+
+**Member**: Hi, Sarah. My name is John Doe, and I’m calling about a billing issue I’ve encountered.
+
+**Agent**: Hi, John! I’d be happy to help you with that. Before we proceed, could I have your member ID number for verification, please?
+
+**Member**: Sure, it’s 123456789.
+
+**Agent**: Thank you, John. Let me pull up your account. One moment, please. 
+
+*(Agent places the member on hold)*
+
+**Agent**: Thank you for your patience, John. I see your account here. Can you please describe the billing issue you’re experiencing?
+
+**Member**: Yes, I received my latest bill, and it shows a balance that’s significantly higher than I expected. I think there might be a mistake.
+
+**Agent**: I understand how concerning that can be. Let me take a closer look at the charges on your bill. 
+
+*(Agent reviews the account)*
+
+**Agent**: Okay, I see that there were some recent claims processed that contributed to the higher balance. It looks like there were two claims for services rendered last month that weren’t fully covered by your plan. 
+
+**Member**: That’s frustrating. I thought those services were covered under my benefits.
+
+**Agent**: I can see why you would think that, John. Let me check the specifics on those claims to clarify. 
+
+*(Agent places the member on hold again)*
+
+**Agent**: Thanks for holding, John. I’ve reviewed the claims, and it turns out that one of the services had a higher copay than expected, and the other was partially denied because the provider didn’t submit the correct coding. 
+
+**Member**: That’s a problem. Is there anything I can do to resolve the denial?
+
+**Agent**"
+b46f7ae0-55f9-4217-bacf-92e1a0f79d1d,2025-06-10 22:03:31,2025-06-10 22:07:51,260,2,104,38,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling Health Guard Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I have a question about my benefits. 
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, can I please verify some information? Can you provide me with your member ID number?
+
+**Member:** Sure, it's 123456789.
+
+**Agent:** Thank you, John. And could you please confirm your date of birth?
+
+**Member:** It's January 15, 1985.
+
+**Agent:** Great, thank you for that information! How can I assist you with your benefits today?
+
+**Member:** I was wondering if I have coverage for physical therapy sessions. I think I might need some after a recent injury.
+
+**Agent:** Let me check your benefits for you. One moment, please. *[Hold]*
+
+**(Hold Music Plays)**
+
+**Agent:** Thanks for your patience, John. I’ve reviewed your policy, and yes, you do have coverage for physical therapy. You’re eligible for up to 20 visits per calendar year with a $25 copay per visit.
+
+**Member:** That’s great to hear! Can you tell me if I need a referral from my primary care doctor before I schedule my first appointment?
+
+**Agent:** Yes, you will need a referral to access physical therapy services. I recommend contacting your primary care physician to get that arranged.
+
+**Member:** Okay, I’ll do that. Is there a specific provider network I should be aware of for the physical therapy? 
+
+**Agent:** Yes, please ensure that you use a provider within our network to maximize your benefits. You can find a list of in-network providers on our website or I can send you a link via email.
+
+**Member:** If you could send me the link, that would be great.
+
+**Agent:** Absolutely!"
+3d8dac0a-5b15-4319-ad10-2c230a1b9997,2025-06-06 16:55:31,2025-06-06 17:00:05,274,1,158,59,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthGuard Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Anderson. I have a question about my benefits.
+
+**Agent:** Hi John! I’m happy to help you with that. Before we proceed, could you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is March 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. Let me pull up your account. One moment please. *[Hold]*
+
+**Agent:** Thank you for your patience, John. I have your account up now. What specifically would you like to know about your benefits?
+
+**Member:** I want to understand what my coverage is for outpatient services. I recently had some tests done, and I’m not sure what’s covered.
+
+**Agent:** Absolutely! Outpatient services typically include doctor visits, lab tests, and certain procedures. Can I confirm if these tests were done at an in-network facility?
+
+**Member:** Yes, they were done at a facility that’s in-network.
+
+**Agent:** Great! For in-network outpatient services, you are generally responsible for a copayment of $20 per visit. Additionally, lab tests are covered at 80% after your deductible is met.
+
+**Member:** Got it. I think I’ve met my deductible for the year, so I should be covered at 80% for the lab tests.
+
+**Agent:** That’s correct, John! Just to clarify, after your copayment, the insurance will cover 80% of the remaining costs for the lab tests. 
+
+**Member:** Thanks for confirming that. I also heard something about preventative services being covered 100%. Can you explain that?
+
+**Agent:** Yes, preventive services such as annual check-ups, vaccinations"
+d0245670-5f7b-4bb5-8f87-9aa7e23a38a1,2025-05-23 20:06:31,2025-05-23 20:10:13,222,0,112,110,"**Transcript: Health Insurance Customer Service Call**
+
+**Agent:** Thank you for calling HealthSecure Insurance, this is Sarah speaking. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Smith, and I’m calling to get some clarification about my benefits. 
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, can I please verify your identity? Could you provide me with your member ID number?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. And could you also confirm your date of birth for me?
+
+**Member:** Yes, it’s June 15, 1985.
+
+**Agent:** Great, thank you for that information. One moment please while I pull up your account. *[HOLD]*
+
+**Agent:** Thank you for your patience, John. I have your account pulled up now. What specific benefits or coverage questions do you have today?
+
+**Member:** I was looking through my benefits booklet, and I’m a bit confused about the coverage for preventive services. Could you explain what’s included?
+
+**Agent:** Absolutely! Preventive services typically include annual check-ups, vaccinations, screenings, and certain diagnostic tests. Most of these services are covered 100% under your plan, as long as you see an in-network provider. 
+
+**Member:** That’s helpful. Does this include things like flu shots and annual physical exams?
+
+**Agent:** Yes, exactly! Flu shots, annual physicals, and screenings like cholesterol and blood pressure checks are all covered. Just remember to get them done at an in-network facility to avoid any out-of-pocket costs. 
+
+**Member:** Got it! What about lab tests? Are they covered under preventive services as well?
+
+**Agent:** Yes, lab tests that are part of your preventive care, such as blood tests during your annual physical, are typically covered too. However, if the doctor"
+350b1de7-8b08-4a37-a0c7-d5eceb90852b,2025-05-30 14:31:31,2025-05-30 14:34:51,200,0,88,112,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthSecure Insurance, this is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Miller. I’m calling because I noticed a discrepancy in my latest billing statement.
+
+**Agent:** Hi John! I’d be happy to help with that. For security purposes, can you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is July 15, 1985, and the last four digits are 1234.
+
+**Agent:** Thank you, John. One moment while I pull up your account. *(pause for a moment)* Okay, I've got your account open. Can you please tell me what specific issue you’re seeing on your statement?
+
+**Member:** Yes, it shows that I was charged for a procedure that I thought was covered under my plan. I had a routine check-up, and I was told it would be fully covered.
+
+**Agent:** I understand your concern. Let me take a look at the details of that procedure and your coverage. Just a moment, please. *(hold)*
+
+**[On Hold Music]**
+
+**Agent:** Thank you for holding, John. I see that the procedure you had is indeed typically covered under your plan, but it appears there was an error in processing the claim. I will need to escalate this issue for a review.
+
+**Member:** Oh, I see. How long will that take?
+
+**Agent:** The review process usually takes about 7 to 10 business days. However, I can expedite the process for you. I’ll mark it as urgent, and you should hear back from us within 3 to 5 business days.
+
+**Member:** That sounds good. Will I receive a confirmation regarding this?
+
+**Agent:** Yes, you will receive a confirmation email once the claim has been processed and a follow-up call from our billing"
+de510798-13d6-4b73-8508-c32f85bc623e,2025-06-01 09:51:31,2025-06-01 09:54:38,187,2,99,16,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthSecure Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Miller. I’m calling because I have a billing issue I need help with.
+
+**Agent:** Absolutely, John! I’d be happy to help you with that. Before we proceed, can I have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. One moment while I pull up your account… (pause) … Okay, I see your account information. Could you please tell me what specific billing issue you’re experiencing?
+
+**Member:** Yes, I received a bill that says I owe $250 for a doctor’s visit, but I thought that was covered under my plan.
+
+**Agent:** I understand how that can be frustrating. Let me check the details of that claim for you. Please hold for just a moment while I look into it. (marking hold)
+
+**(Hold music plays for a few seconds)**
+
+**Agent:** Thank you for your patience, John. I have the information regarding your claim. It looks like there was a mistake in processing your bill, and it should have been fully covered. 
+
+**Member:** Oh, really? That’s a relief! So, what happens next?
+
+**Agent:** I’ll go ahead and correct the billing error on our end. You won’t need to pay the $250. Additionally, you should receive an updated statement reflecting this change within the next few days.
+
+**Member:** That sounds great! Will I get a confirmation email too?
+
+**Agent:** Yes, you will receive a confirmation email once the update has been processed. It should arrive within 24 to 48 hours.
+
+**Member:** Perfect! Thank you so much for your help, Sarah. I was really worried about this.
+
+**"
+7f432a4f-842a-4139-b516-ccf715655407,2025-06-07 06:32:31,2025-06-07 06:36:29,238,3,145,63,"**Transcript of Customer Service Call**
+
+**Customer:**  
+*Dialing the number…*  
+*Phone rings.*  
+*Music plays.*  
+*Agent answers.*  
+
+**Agent:**  
+Thank you for calling Health First Insurance, where your health is our priority! My name is Sarah. How can I assist you today?
+
+**Customer:**  
+Hi, Sarah! This is Mark Johnson. I’m trying to find a provider in my area. Can you help me with that?
+
+**Agent:**  
+Absolutely, Mark! I’d be happy to help you with your provider lookup. First, I need to verify some information to access your account. Can you please provide me with your member ID?
+
+**Customer:**  
+Sure, it’s 123456789.
+
+**Agent:**  
+Thank you! And could you please confirm your date of birth?
+
+**Customer:**  
+It’s July 12, 1985.
+
+**Agent:**  
+Great, thank you for that information, Mark. Just a moment while I pull up your account. *[Pause]*  
+*Music plays…*  
+
+**Agent:**  
+Thank you for your patience! I’ve got your account ready. Could you let me know what type of provider you’re looking for? For example, are you seeking a primary care physician, a specialist, or something else?
+
+**Customer:**  
+I’m looking for a primary care physician. 
+
+**Agent:**  
+Got it! Can you please provide me with your ZIP code so I can find providers near you?
+
+**Customer:**  
+Sure, my ZIP code is 90210.
+
+**Agent:**  
+Thank you! One moment while I search for primary care physicians in your area. *[Pause]*  
+*Music plays…*  
+
+**Agent:**  
+Thanks for holding, Mark! I found several primary care physicians in your area. Here are a few options: Dr. Emily Roberts at Sunnyvale Health Center, and Dr. John Smith at Beverly Health Associates. Both are in-network"
+3af83828-ff3b-44ae-bcee-00e14fee7d8e,2025-05-29 20:33:31,2025-05-29 20:36:54,203,3,123,-97,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How may I assist you today?
+
+**Member:** Hi, Sarah. My name is John Miller, and I have a question about my benefits.
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we get started, can I please verify your identity? Could you provide me with your member ID and date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is July 15, 1980.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account… *[pause]* … Okay, I have your information here. How can I assist you with your benefits today?
+
+**Member:** I’m wondering if my plan covers chiropractic services. I’ve been having some back pain, and I might need to see someone.
+
+**Agent:** I can help you with that. Let me check your plan details regarding chiropractic services. One moment, please. *[hold]*
+
+**Member:** Sure, take your time.
+
+**Agent:** *[after hold]* Thank you for your patience, John! I see that your plan does cover chiropractic services, but there are some requirements. You’ll need a referral from your primary care doctor, and there’s a limit of 12 visits per year.
+
+**Member:** Got it! So, I need to get a referral first. How do I go about that?
+
+**Agent:** Yes, that’s correct. You can either call your primary care doctor’s office directly to request a referral or use our online patient portal if you have access. They’ll be able to provide you with the necessary paperwork.
+
+**Member:** That sounds straightforward. Is there anything else I should know about the coverage?
+
+**Agent:** Yes, it’s also worth noting that you may need to pay a copay for each visit, depending on the"
+d1080faa-39c9-48d5-919c-8d9bfdab5e59,2025-06-06 08:09:31,2025-06-06 08:13:39,248,2,99,107,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is Jessica Adams. I'm calling because I need help with the provider lookup on your website. 
+
+**Agent:** Hi Jessica! I’d be happy to help you with that. Before we proceed, can I please verify some information? Could you provide me with your date of birth and member ID?
+
+**Member:** Sure! My date of birth is March 15, 1985, and my member ID is 456789123.
+
+**Agent:** Thank you, Jessica. One moment while I verify your information… *[pause]* Thank you for your patience. I have your account pulled up. How can I assist you with the provider lookup?
+
+**Member:** I’m trying to find a primary care physician in my area, but I’m not sure how to use the search feature on the site.
+
+**Agent:** I understand. It can be a bit tricky sometimes. Could you let me know your zip code so I can guide you better?
+
+**Member:** Of course! My zip code is 90210.
+
+**Agent:** Great! When you go to our website, you should see a “Find a Provider” link at the top of the page. Click on that, and you’ll see options to search by specialty or location. 
+
+**Member:** Okay, I see that. What do I need to enter for the location?
+
+**Agent:** You can enter your zip code, which you already provided, and then select “Primary Care Physician” from the specialty dropdown menu.
+
+**Member:** Got it. I see a list of doctors now. Is there a way to check if they are accepting new patients?
+
+**Agent:** Yes! Each doctor’s profile will indicate whether they are accepting new patients. Just click on their name for more details.
+
+**Member:** Awesome! Thank you so much,"
+e409b8b5-ec24-482f-b54a-f0855791fc21,2025-05-24 05:36:31,2025-05-24 05:41:12,281,1,183,70,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, I’m calling to check on the status of a claim I submitted last month.
+
+**Agent:** Of course! I'd be happy to help you with that. May I have your name, please?
+
+**Member:** Sure, it’s Jessica Miller.
+
+**Agent:** Thank you, Jessica. Can you please verify your date of birth for me?
+
+**Member:** It’s March 15, 1985.
+
+**Agent:** Great, thank you for that information. One moment while I pull up your account. *[Hold]*
+
+**Agent:** Thank you for your patience, Jessica. I have your claim details here. Could you please provide me with the claim number?
+
+**Member:** Yes, it’s 123456789.
+
+**Agent:** Thank you. I see that claim was submitted on September 15th for a routine check-up. Let me check the status for you. *[Pause]* It appears that your claim is currently in the processing stage.
+
+**Member:** What does that mean? How long does that usually take?
+
+**Agent:** Typically, claims take about 14 to 21 business days to process, and it looks like it’s still within that time frame. However, I see that it was flagged for additional review.
+
+**Member:** Additional review? What does that involve?
+
+**Agent:** It can involve a few things, such as confirming the details of the service or needing more information from your provider. I can follow up on this for you if you’d like.
+
+**Member:** Yes, please. Can you check when they expect to complete the review?
+
+**Agent:** Absolutely, let me take a moment to get that information. *[Hold]*
+
+**Agent:** Thanks for waiting, Jessica. I see that the review is expected to be completed by next Wednesday, October 4th"
+3a90b1a6-df37-4453-841b-6e54a699efa4,2025-05-27 01:59:31,2025-05-27 02:03:31,240,1,131,84,"**Transcript: Customer Service Call - Claim Status Inquiry**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Smith, and I’m calling to check on the status of my recent claim. 
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we get started, can I please verify your account? Could you provide me with your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure! My date of birth is March 15, 1980, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. Just a moment while I pull up your information.  *(Hold)*
+
+**Member:** No problem. 
+
+**Agent:** Thank you for your patience, John. I found your account. Can you confirm the claim number you’re inquiring about?
+
+**Member:** Yes, it’s 987654321.
+
+**Agent:** Great! I see that your claim was submitted on September 15th for a doctor’s visit. Let me check its current status. *(Hold)*
+
+**Member:** Okay, thank you.
+
+**Agent:** Thank you for holding, John. It looks like your claim is still in processing. We received all the necessary documentation, but it’s currently being reviewed by our claims department. This process typically takes about 7 to 10 business days.
+
+**Member:** I see. So, it hasn’t been denied or approved yet?
+
+**Agent:** Correct. It hasn't been denied or approved just yet. I recommend checking back in a few days if you don’t hear anything. You can also check the status online through your member portal.
+
+**Member:** That sounds good. Is there a way to expedite it if needed?
+
+**Agent:** Unfortunately, we can’t expedite the review process unless there are extenuating circumstances"
+df824cfc-ad1e-468e-9ca3-be65f36b8a2b,2025-05-31 13:43:31,2025-05-31 13:47:13,222,3,115,-7,"**Transcript of Customer Service Call: Claim Status Inquiry**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Smith. I’m calling to check on the status of my recent claim. 
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, can I please verify some information? Could you provide me with your member ID?
+
+**Member:** Sure, it’s 12345678.
+
+**Agent:** Thank you, John. And can you please confirm your date of birth?
+
+**Member:** Yes, it’s January 15, 1985.
+
+**Agent:** Great, thank you for that information. One moment while I pull up your claim details.  *(Hold)*
+
+**[Hold Music]**
+
+**Agent:** Thank you for your patience, John. I have your claim information here. It looks like your claim was submitted on September 20, 2023, and it’s currently under review. 
+
+**Member:** Oh, I see. How long does that usually take?
+
+**Agent:** Typically, claims take about 10 to 14 business days to process. Since your claim was submitted just a few days ago, it should be reviewed shortly. 
+
+**Member:** Okay, that makes sense. Is there anything I can do to expedite the process?
+
+**Agent:** Unfortunately, there’s not much that can be done to speed things up while it’s under review. However, if you haven’t received a decision within 14 business days, feel free to reach out again. 
+
+**Member:** Got it. I appreciate the information. What happens once it’s approved?
+
+**Agent:** Once your claim is approved, you’ll receive a notification in the mail, and your benefits will be applied according to your policy. If there are any issues, we’ll also reach out to you directly.
+
+**Member:** Sounds"
+921d38a8-adf6-45c5-8e2b-7d9e6c7e8936,2025-06-17 16:31:31,2025-06-17 16:36:26,295,1,185,70,"**Customer Service Call Transcript**
+
+**[Call Begins]**
+
+**Agent:** Thank you for calling HealthSecure Insurance! My name is Jessica. How can I assist you today?
+
+**Member:** Hi Jessica, this is Mark Thompson. I have a question about my benefits.
+
+**Agent:** Hi Mark! I’d be happy to help you with that. Before we proceed, can I please have your member ID number or date of birth for verification?
+
+**Member:** Sure! My member ID is 123456789.
+
+**Agent:** Thank you, Mark. One moment while I pull up your information. [Pause for verification] 
+
+**Agent:** Thank you for holding, Mark. I have your information here. What specific benefits would you like to know about today?
+
+**Member:** I’d like to understand my coverage for dental services. I think I have a dental plan, but I’m not sure what it includes.
+
+**Agent:** Absolutely! Let me check your dental plan details. [Pause as the agent reviews the information] Okay, I see that you have a standard dental plan. You’re covered for two cleanings per year, basic preventive services like exams and X-rays, and a portion of major services such as fillings and root canals.
+
+**Member:** That's great! What about orthodontics? I have a teenager who might need braces.
+
+**Agent:** Good question! Your plan does cover orthodontic services, but there’s a waiting period of 12 months from the effective date of your plan. After that, it typically covers 50% of the costs, with a maximum benefit of $1,500.
+
+**Member:** Got it. Is there a specific provider network I need to use for those services?
+
+**Agent:** Yes, we recommend using providers within our dental network to maximize your benefits and minimize out-of-pocket costs. You can find a list of network providers on our website or I can send you a list via email.
+
+**Member:** That would be great, please!"
+bfe823f1-d2b0-4454-ad76-8d6df04443e6,2025-05-29 13:02:31,2025-05-29 13:06:46,255,2,159,-8,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance! This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Mitchell, and I’m calling about a billing issue I noticed on my account.
+
+**Agent:** Sure, John. I’d be happy to help you with that. Before we proceed, can I have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Yes, my member ID is 123456789.
+
+**Agent:** Thank you, John. Let me pull up your account. One moment, please.  *(Hold)*
+
+**Agent:** Thanks for your patience, John. I’ve got your account here. Could you please tell me specifically what issue you're seeing on your bill?
+
+**Member:** I was recently billed for a doctor visit that I thought was covered under my plan, but it shows as an out-of-network charge.
+
+**Agent:** I understand your concern. Let me take a look at the details of that visit. Please hold for just a moment while I check the specifics. *(Hold)*
+
+**Agent:** Thanks for holding, John. I see that the doctor you visited is indeed listed as out-of-network, which is why you were charged at a higher rate. However, I can help you understand your options.
+
+**Member:** So, there’s no way to change this charge?
+
+**Agent:** Well, there is a process called “out-of-network exception.” If the visit was necessary and you weren't aware of the doctor's network status, you can submit an appeal to our claims department for reconsideration.
+
+**Member:** That sounds like a lot of work. What do I need to do to start this process?
+
+**Agent:** It’s actually quite straightforward. I can send you a form to your email that outlines the appeal process, or I can guide you on how to submit it online. Which option do you prefer?
+
+**"
+094dc211-2c1c-4c90-963b-3fd8c20788f3,2025-05-26 21:43:31,2025-05-26 21:48:00,269,1,121,118,"**Transcript of Customer Service Call - Health Insurance Billing Issue**
+
+**[Ring... Ring...]**
+
+**Agent:** Thank you for calling HealthPlus Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Thompson. I’m calling because I have a billing issue I need help with.
+
+**Agent:** Hi John! I’d be happy to help you with that. For verification purposes, could you please provide me with your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is March 5, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. Please hold for a moment while I verify your information. 
+
+**[Hold Music Plays...]**
+
+**Agent:** Thank you for your patience, John. I’ve verified your information. Can you please explain the billing issue you’re experiencing?
+
+**Member:** Yes, I received a bill for $250 from last month’s visit, but I thought my copay would cover the whole amount. I’m confused about why I owe anything.
+
+**Agent:** I understand your concern. Let me check the details of your recent claim. Could you hold for just a moment while I pull that up?
+
+**[Hold Music Plays...]**
+
+**Agent:** Thanks for holding, John. I see here that your visit was categorized as a specialist appointment, and while your copay applies, there were additional charges for a procedure that wasn’t covered under your plan. 
+
+**Member:** That’s frustrating. I wasn’t informed about that procedure being extra. Can I appeal this charge?
+
+**Agent:** Absolutely, John. You have the right to appeal. I can guide you through the process. Would you like me to send you the appeal form via email?
+
+**Member:** Yes, that would be great. 
+
+**Agent:** Can you please confirm the email address you’d"
+2acd3e16-6c0a-4e2a-b75a-3d77c8337319,2025-06-20 18:41:31,2025-06-20 18:45:14,223,0,153,70,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, I’m John Doe. I need help with finding a provider that’s in-network for my plan.
+
+**Agent:** I’d be happy to help you with that, John. Before we proceed, can I please verify your identity? Could you provide me with your member ID number?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you! And can you please confirm your date of birth?
+
+**Member:** Yes, it’s March 15, 1980.
+
+**Agent:** Great, thank you for that information, John. One moment while I look up your details… *[Hold]*
+
+**(Hold for 30 seconds)**
+
+**Agent:** Thank you for your patience, John. I have your information here. Can you tell me what type of provider you’re looking for? For example, a primary care physician, specialist, or something else?
+
+**Member:** I’m looking for a primary care physician.
+
+**Agent:** Perfect! What is your zip code so I can find providers near your location?
+
+**Member:** I live in 90210.
+
+**Agent:** Thank you! I’ll look for in-network primary care physicians in that area. Just a moment… *[Hold]*
+
+**(Hold for 20 seconds)**
+
+**Agent:** Thanks for holding, John. I found several in-network primary care physicians near you. Would you like me to provide you with their names and contact information?
+
+**Member:** Yes, please!
+
+**Agent:** Here are a few options: 
+1. Dr. Emily Smith, located at 1234 Sunset Blvd. Her phone number is (555) 123-4567.
+2. Dr. Robert Johnson, located at 5678 Beverly Dr. You can reach him at (555) 987-6543"
+e7d4cb99-79c0-43af-ab3d-4e4c74d5b384,2025-05-24 18:30:31,2025-05-24 18:35:06,275,2,170,43,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Miller. I’m a member, and I’d like to get some help with finding a provider in my network.
+
+**Agent:** Sure, John! I’d be happy to help you with that. Can I please verify your information for security purposes? Could you provide me with your member ID number?
+
+**Member:** Yes, it’s 123456789.
+
+**Agent:** Thank you, John. Can you also provide your date of birth?
+
+**Member:** Sure, it’s March 15, 1985.
+
+**Agent:** Great, thank you for that information. Just a moment while I pull up your account. *[Hold]*
+
+**(Background hold music plays for 15 seconds.)**
+
+**Agent:** Thanks for holding, John. I have your account pulled up now. Can you tell me what type of provider you are looking for? Is it a primary care physician, specialist, or something else?
+
+**Member:** I’m looking for a primary care physician.
+
+**Agent:** Perfect! What is your zip code?
+
+**Member:** It’s 90210.
+
+**Agent:** Thank you. One moment while I search for primary care providers in your network in the 90210 area. *[Hold]*
+
+**(Background hold music plays for 20 seconds.)**
+
+**Agent:** Thanks for your patience, John. I’ve found several primary care physicians in your area that are in-network. Would you like their names and contact information?
+
+**Member:** Yes, please!
+
+**Agent:** Alright, here are a few options:  
+1. Dr. Emily Chen, located at 123 Health St. Her phone number is (555) 123-4567.  
+2. Dr. Mark Johnson, located at 456 Wellness Ave. His phone number is ("
+fa550ea0-3779-4c02-b2fa-aaa8c619a992,2025-06-17 20:24:31,2025-06-17 20:28:16,225,1,102,84,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthCare Solutions, this is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Davis. I’m calling because I have a billing issue I need help with.
+
+**Agent:** I’d be happy to help you with that, John. Before we proceed, can I please verify some information? Could you provide your member ID number?
+
+**Member:** Yes, my member ID is 123456789.
+
+**Agent:** Thank you, John. And could you please confirm your date of birth for me?
+
+**Member:** Sure, it’s March 12, 1985.
+
+**Agent:** Great! Thank you for that information. How can I assist you with your billing issue today?
+
+**Member:** I received a bill for my last visit to the doctor, but the amount seems higher than what I was expecting. I thought my copay would be lower.
+
+**Agent:** I understand your concern, John. Let me take a moment to look into that for you. Please hold on for just a moment while I pull up your account. 
+
+**[Hold Music Plays]**
+
+**Agent:** Thank you for holding, John. I’ve reviewed your account and the bill you received. It appears that your doctor’s office submitted a charge that was higher than what was processed under your plan. 
+
+**Member:** Oh, okay. So, what does that mean for my bill?
+
+**Agent:** Based on your plan details, your copayment for that visit should be $20, but the office submitted a higher amount initially. I’ll need to make an adjustment to your account, which will lower your bill.
+
+**Member:** That sounds good. How long will that take?
+
+**Agent:** Once we process the adjustment, it typically takes 3-5 business days for the new bill to generate. I can also send you a confirmation email once that’s completed. Would that work for"
+1ca2a9a3-e6ad-43a2-9cbd-0043b2fa843b,2025-06-10 20:09:31,2025-06-10 20:14:26,295,3,133,87,"**Transcript of Customer Service Call**
+
+**Agent**: Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member**: Hi, Sarah. My name is John Doe, and I have a question about my benefits.
+
+**Agent**: Hi, John! I’d be happy to help you with that. Can I please verify your identity? Could you provide me with your member ID number and the date of birth?
+
+**Member**: Sure! My member ID is 123456789, and my date of birth is January 15, 1985.
+
+**Agent**: Thank you, John. Just a moment while I pull up your account. (pause) 
+
+**Agent**: Alright, I have your account here. How can I assist you with your benefits today?
+
+**Member**: I want to know if my recent visit to the specialist is covered. I saw Dr. Smith last week.
+
+**Agent**: Let me look into that for you. (pause) Okay, I see that Dr. Smith is indeed part of our network. Could you remind me what services you received during your visit?
+
+**Member**: I had a consultation and some lab work done.
+
+**Agent**: Thank you for that information. Just to confirm, did you receive any diagnostic tests during that visit, or was it just the consultation?
+
+**Member**: Just the consultation and some basic blood tests.
+
+**Agent**: Great, thanks for clarifying. Based on your plan, consultations with in-network specialists are covered at 80%, and the lab work is fully covered as long as it’s done at an in-network facility. 
+
+**Member**: So, I won’t have to pay for the lab work at all? 
+
+**Agent**: That’s correct! As long as the lab is in-network, there will be no charge for the lab tests. The consultation will be subject to your copay, which"
+156f6939-2053-4bb6-87b1-74f4248ed8a4,2025-05-31 14:43:31,2025-05-31 14:48:18,287,0,146,141,"**Transcript of Customer Service Call: Health Insurance Member Inquiry**
+
+---
+
+**Agent:** Thank you for calling HealthGuard Insurance. This is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Smith, and I’m calling to inquire about my benefits. I have a few questions regarding my recent surgery coverage.
+
+**Agent:** Sure, John! I’d be happy to help you with that. Before we get started, could you please provide me with your member ID or your date of birth for verification?
+
+**Member:** Of course! My member ID is 123456789, and my date of birth is April 15, 1985.
+
+**Agent:** Thank you, John. Just a moment while I pull up your information. *[pause]* Okay, I have your account here. How can I assist you with your surgery coverage?
+
+**Member:** I had a knee surgery last month, and I’m trying to understand what portion of the costs will be covered by my plan. I received some preliminary statements, but I’m a bit confused.
+
+**Agent:** I understand how that can be confusing. Let me put you on a brief hold while I review your claim details. I’ll be right back with you. *[hold]*
+
+**[Hold music plays for approximately 30 seconds]**
+
+**Agent:** Thank you for holding, John. I appreciate your patience. I have your claim details now. Your plan covers 80% of the costs for outpatient knee surgeries after your deductible is met.
+
+**Member:** That’s good to know. Can you tell me what my deductible is?
+
+**Agent:** Yes, your annual deductible is $1,500. Since you've already had a surgery this year, just make sure you’ve satisfied that amount before your 80% coverage kicks in.
+
+**Member:** That makes sense. I did pay some out-of-pocket costs already. Can you confirm how much I’ve used toward my deductible?
+
+**Agent"
+fb17349f-fda3-49b0-bf54-5f101d8c7d5a,2025-06-20 13:27:31,2025-06-20 13:30:56,205,1,138,12,"**Customer Service Call Transcript**
+
+**[Phone ringing]**
+
+**Agent:** Thank you for calling HealthCare Plus, this is Jessica speaking. How can I assist you today?
+
+**Member:** Hi, Jessica. My name is John Smith, and I’m trying to find a provider in my area. 
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we proceed, could I please verify your account? Can you provide me with your date of birth and your member ID?
+
+**Member:** Sure! My date of birth is March 10, 1985, and my member ID is 123456789.
+
+**Agent:** Thank you, John. One moment while I pull up your information. 
+
+**[Hold music plays for 30 seconds]**
+
+**Agent:** Thanks for holding, John! I have your account details now. Can you tell me what type of provider you're looking for? For example, are you looking for a primary care physician, a specialist, or something else?
+
+**Member:** I need to find a primary care physician, preferably someone close to my home in Austin, Texas.
+
+**Agent:** Great! I can help you with that. Do you have any specific preferences, such as gender or languages spoken?
+
+**Member:** I would prefer a female doctor, and it would be great if she spoke Spanish.
+
+**Agent:** Let me see what I can find for you. 
+
+**[Hold music plays for 20 seconds]**
+
+**Agent:** Thanks for your patience, John. I found a few female primary care physicians in the Austin area who speak Spanish. One doctor is Dr. Maria Gonzalez, located at 123 Health St. The second option is Dr. Ana Torres at 456 Wellness Ave. Would you like their contact information?
+
+**Member:** Yes, please! That would be helpful.
+
+**Agent:** Sure! Dr. Maria Gonzalez's office number is (512) 555-1234, and Dr."
+9abaebb3-0d9f-4bb9-8109-36134a34e678,2025-06-01 13:17:31,2025-06-01 13:21:28,237,1,152,47,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthSure Insurance, this is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson, and I have a question about my recent bill. 
+
+**Agent:** Hi John! I can help you with that. For verification purposes, could you please provide me with your member ID number?
+
+**Member:** Sure, it's 987654321.
+
+**Agent:** Thank you, John. Can you please confirm your date of birth?
+
+**Member:** It's March 15, 1985.
+
+**Agent:** Great, thank you for that information. How can I assist you with your billing issue today?
+
+**Member:** I noticed that I was charged a higher premium this month, and I’m not sure why. 
+
+**Agent:** I understand your concern, John. Let me pull up your account and take a look at your billing statement. Please hold for just a moment while I do that.
+
+**[Hold for 30 seconds]**
+
+**Agent:** Thank you for holding, John. I found your account, and I see the increase in your premium this month. It appears that there was a rate adjustment due to changes in your policy coverage. 
+
+**Member:** A rate adjustment? I wasn’t notified about that at all.
+
+**Agent:** I apologize for the inconvenience, John. The notification was sent via email, but it seems you may have missed it. Would you like me to resend that notification to you?
+
+**Member:** Yes, that would be great. I don’t recall seeing anything about it.
+
+**Agent:** Of course! I’ll resend the notification to your email. Could you please confirm the email address on file?
+
+**Member:** It’s john.thompson@email.com.
+
+**Agent:** Thank you, John. I’ll send that right away. In the meantime, is there anything else you’d like to clarify regarding your bill or your coverage?
+
+**Member:**"
+92b1e885-3b64-4119-88d0-e3983f0cb077,2025-06-14 06:53:31,2025-06-14 06:57:49,258,2,171,25,"**Transcript of Customer Service Call: Health Insurance Billing Inquiry**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I’m calling because I have a question about my most recent bill.  
+
+**Agent:** Hi John! I’d be happy to help you with that. Can I please have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account. *[pause]* Okay, I have your account here. I see your most recent bill was issued on October 15th. What specifically would you like to know about it?
+
+**Member:** I noticed a charge for $200 that I didn’t expect. Can you explain what that’s for?
+
+**Agent:** Absolutely, let me take a closer look at that charge. *[pause]* It appears that the $200 charge is for a specialist visit on September 30th that was not covered under your plan due to a lack of prior authorization.
+
+**Member:** Oh, I didn’t realize I needed prior authorization. Is there any way to appeal that charge?
+
+**Agent:** Yes, you can definitely appeal the charge. I can help you with the appeal process. Would you like me to provide you with the necessary steps?
+
+**Member:** Yes, please! That would be great.
+
+**Agent:** Alright. The first step is to complete an appeal form, which I can send to your email. After that, you’ll need to include any supporting documents, like notes from your doctor. Once you submit that, it typically takes about 30 days to review.
+
+**Member:** Perfect! Can you send that form to my email address on file? It’s john.thompson@email.com.
+
+**Agent:** Sure, I’m sending"
+282b6496-4f24-4952-8a9a-a15b16d952a9,2025-06-14 02:11:31,2025-06-14 02:16:15,284,2,118,108,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance, this is Jessica speaking. How can I assist you today?
+
+**Member:** Hi, Jessica. My name is Sarah Thompson, and I'm calling about a billing issue I've noticed on my account.
+
+**Agent:** Hi, Sarah! I'd be happy to help you with that. For verification purposes, could you please provide me with your member ID and date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is July 14, 1985.
+
+**Agent:** Thank you, Sarah. Just a moment while I pull up your account… (pausing) … okay, I have your account open. Can you please describe the issue you're experiencing?
+
+**Member:** Yes, I received my latest bill, and it shows a charge for a service I never received. It's for a physical therapy session dated last month.
+
+**Agent:** I understand why that would be concerning. Let me take a look at the details of that charge. One moment, please. (hold)
+
+**Agent:** Thank you for holding, Sarah. I see the charge you're referring to. It appears there was an error in our billing system, and the charge was incorrectly applied to your account.
+
+**Member:** Oh no! So, what does that mean for my bill?
+
+**Agent:** Since it was an error, I will remove that charge from your account and update your bill accordingly. You should see that reflected in your account within the next 48 hours.
+
+**Member:** That’s a relief! Thank you for taking care of that. Will I receive a revised bill?
+
+**Agent:** Yes, you'll receive a revised bill via email and through regular mail once the adjustment is made. Is there anything else you’d like to go over today?
+
+**Member:** No, that was my main concern. I appreciate your help with this!
+
+**Agent:** You’re very welcome, Sarah!"
+dca28a16-8d66-4190-8db1-d51dd5ec8740,2025-06-18 20:29:31,2025-06-18 20:33:27,236,3,126,-31,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthWise Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Doe, and I’m a member. I need help with finding a provider that accepts my insurance.
+
+**Agent:** Of course, John! I’d be happy to help you with that. Can I please verify your member ID and date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is January 15, 1985.
+
+**Agent:** Thank you, John. One moment while I pull up your account. [*Pause*]
+
+**(Hold) music plays for about 30 seconds.**
+
+**Agent:** Thank you for your patience, John. I have your information here. Can you tell me what type of provider you’re looking for? For example, a primary care doctor, specialist, or something else?
+
+**Member:** I’m looking for a primary care physician.
+
+**Agent:** Great! What city and state are you in? And do you have any preferences for the gender of the doctor or any specific specialties?
+
+**Member:** I’m in Seattle, Washington. I don’t have a preference for gender, but I’d like someone who has experience with managing chronic conditions.
+
+**Agent:** Got it! Just one moment while I look up some options in Seattle for you. [*Pause*]
+
+**(Hold) music plays for about 30 seconds.**
+
+**Agent:** Thank you for holding, John. I found several primary care physicians in Seattle who accept your insurance. One option is Dr. Emily Carter, who has a focus on chronic disease management. Her office is located at 123 Main St, and they’re accepting new patients.
+
+**Member:** That sounds great! Do you have her contact number?
+
+**Agent:** Yes, you can reach Dr. Carter’s office at (206) 555-019"
+5ee4e14a-3b65-4c27-8507-b0a273336384,2025-05-31 15:24:31,2025-05-31 15:28:17,226,0,127,99,"**Transcript of Customer-Service Call**
+
+**Agent:** Thank you for calling HealthCare USA. This is Jamie speaking. How can I assist you today?
+
+**Member:** Hi Jamie, my name is Sarah Thompson. I’m calling about a billing issue I noticed on my last statement.
+
+**Agent:** Hi Sarah! I’d be happy to help you with that. Before we proceed, could you please provide me with your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure! My member ID is 123456789.
+
+**Agent:** Thank you, Sarah. Please hold for just a moment while I pull up your account. 
+
+**(Hold Music)**
+
+**Agent:** Thank you for your patience, Sarah. I have your account pulled up. Can you tell me more about the billing issue you’re experiencing?
+
+**Member:** Yes, I received a bill for $200 for a recent doctor visit, but I thought my co-pay was only $20. I’m not sure why I’m being charged so much.
+
+**Agent:** I understand your concern. Let me take a look at the details of that visit. Just a moment, please.
+
+**(Hold Music)**
+
+**Agent:** Thanks for holding, Sarah. I see that the visit was billed as an out-of-network service, which is why your co-pay was higher than expected. 
+
+**Member:** Oh, I see. I didn’t realize that doctor was out-of-network. 
+
+**Agent:** Yes, that can happen sometimes. If you’d like, I can help you find an in-network provider for your future visits to avoid this issue going forward.
+
+**Member:** That would be great! I’d appreciate that.
+
+**Agent:** Absolutely! I’ll send you a list of in-network providers in your area via email. Can I confirm the email address we have on file for you is sarah.thompson@email.com?
+
+**Member:** Yes, that’s correct!
+
+**Agent"
+29a1c2b6-993d-473b-9504-fbafed42b4f6,2025-05-29 20:10:31,2025-05-29 20:14:05,214,1,143,51,"**Transcript of Customer Service Call: Health Insurance Member Inquiry**
+
+**Agent:** Thank you for calling Healthy Life Insurance. This is Jessica speaking. How can I assist you today?
+
+**Member:** Hi Jessica, my name is John Smith. I’m calling because I have some questions about my benefits.
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we dive in, could you please verify some information for me? Can you provide your member ID and date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is January 15, 1985.
+
+**Agent:** Thank you, John. Just a moment while I pull up your information. [*Hold music plays for 30 seconds*]
+
+**Agent:** Thank you for your patience, John. I have your account here. What specific questions do you have about your benefits?
+
+**Member:** I wanted to know more about coverage for preventive care. Are annual check-ups fully covered?
+
+**Agent:** Yes, they are! As a member, you’re entitled to one annual preventive care visit per calendar year without any copay. That includes your check-up and screenings that are recommended by your doctor.
+
+**Member:** That’s great to hear! What about vaccines? Do they cover those as well?
+
+**Agent:** Yes, vaccines are covered under your preventive care benefits too. Most standard vaccines, like the flu shot and certain others recommended by the CDC, will be fully covered.
+
+**Member:** What if I need to see a specialist? How does that work?
+
+**Agent:** If you need to see a specialist, you’ll typically need a referral from your primary care physician. Once you have the referral, your specialist visit will be covered according to your plan's benefits. Just remember, some specialists may have a copay.
+
+**Member:** Got it. And what about out-of-network benefits? Are there any?
+
+**Agent:** Yes, we do offer"
+a8f64105-7f44-45fa-898b-521ab86bf416,2025-06-06 01:06:31,2025-06-06 01:11:27,296,1,203,81,"**Transcript of Customer Service Call: Health Insurance Inquiry**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Sarah speaking. How may I assist you today?
+
+**Member:** Hi Sarah, my name is John Miller. I have a quick question about my benefits.
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, could you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is March 15, 1980, and the last four digits of my SSN are 1234.
+
+**Agent:** Thank you for that information, John. Let me pull up your account. Please hold for just a moment while I gather your details. *[Hold music]*
+
+**[Hold Duration: Approx. 30 seconds]**
+
+**Agent:** Thank you for your patience, John. I have your account up now. What specific benefits would you like to inquire about today?
+
+**Member:** I wanted to know if my plan covers chiropractic services. I've been experiencing some back pain and was considering seeing a chiropractor.
+
+**Agent:** Yes, John. Your plan does cover chiropractic services. You have a limit of 12 visits per year with a copayment of $25 per visit. Would you like me to provide you with a list of in-network chiropractors?
+
+**Member:** That would be great! Do I need to get a referral from my primary care physician before I make an appointment?
+
+**Agent:** For your specific plan, a referral is not necessary for chiropractic care. You can schedule an appointment directly with any in-network chiropractor. I can email you a list of providers in your area if you'd like.
+
+**Member:** Yes, please! That would be really helpful.
+
+**Agent:** I can do that. Could you please confirm the email address you’d like me to send it to?
+
+**Member:** Sure, it's john.miller@email.com"
+db87e541-771d-4ea5-a118-6f243879697f,2025-06-02 16:09:31,2025-06-02 16:13:13,222,2,155,15,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Doe, and I’d like to check the status of a claim I submitted about two weeks ago.
+
+**Agent:** Of course, John. I can help you with that. Can you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure! My date of birth is March 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you for that information, John. One moment while I pull up your account. *[Hold]*
+
+**Agent:** Thank you for holding, John. I have your claim details here. Can you please confirm the date of service for the claim you’re inquiring about?
+
+**Member:** Yes, it was on October 5, 2023.
+
+**Agent:** Thank you! I see that your claim was processed on October 10, 2023. It was approved, and the payment was issued to your provider on October 12, 2023.
+
+**Member:** That’s great to hear! But I haven’t seen the payment reflected in my account yet. 
+
+**Agent:** I understand your concern, John. It typically takes about 5 to 7 business days for the payment to appear in your provider's account after it has been issued. Since it was processed on October 12, I would recommend checking with your provider if it hasn't shown up by the end of this week.
+
+**Member:** Okay, that makes sense. I’ll give them a call. Is there anything else I need to do on my end?
+
+**Agent:** No, you don’t need to take any further action. Just keep an eye on your provider’s account, and if you have any further questions or concerns, feel free to"
+e7b1a79a-cbf9-4fd9-8939-f8783addff5c,2025-06-14 10:45:31,2025-06-14 10:50:23,292,3,130,30,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I’m calling to ask about my benefits. 
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we proceed, can I please verify your identity? Could you provide me with your member ID and the date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is January 5, 1980.
+
+**Agent:** Thank you, John. One moment while I pull up your information. *(pause for a few moments)*
+
+**Agent:** Thank you for your patience. I have your information here. What specific benefit questions do you have today?
+
+**Member:** I wanted to know if my recent lab work is covered under my plan. 
+
+**Agent:** Let me check the details of your plan. Could you please provide me with the name of the lab where you had the tests done?
+
+**Member:** Yes, it was at HealthLab Diagnostics.
+
+**Agent:** Thank you for that information. I’ll check the coverage for HealthLab Diagnostics. One moment please. *(hold)*
+
+**Agent:** Thanks for holding, John. I was able to confirm that lab work done at HealthLab Diagnostics is covered under your plan. However, you may have a copay of $30 per visit. 
+
+**Member:** Okay, that sounds good. What if I need to get additional tests done?
+
+**Agent:** As long as the additional tests are deemed medically necessary and performed at an in-network facility, they should also be covered under your benefits. Just keep in mind that you’ll want to check if there are any specific copays for those tests.
+
+**Member:** Got it. Is there a limit on how many tests I can have in a year?
+
+**Agent:** Yes, John. Typically"
+2675d511-85ef-4cb7-b871-6bda2cf678b2,2025-05-27 23:38:31,2025-05-27 23:43:17,286,3,185,-64,"**Transcript: Customer Service Call for Claims Inquiry**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Anderson, and I'm calling to check the status of a claim I submitted last month.
+
+**Agent:** Of course, John! I’d be happy to help you with that. Can I have your member ID or the last four digits of your Social Security number for verification, please?
+
+**Member:** Sure! My member ID is 123456789.
+
+**Agent:** Thank you, John. One moment while I pull up your information. 
+
+*(pause for a moment)*
+
+**Agent:** I see your claim for a doctor’s visit on February 15th. Can you confirm the date of service for me?
+
+**Member:** Yes, it was February 15th.
+
+**Agent:** Great, thank you. I’m just checking the status of that claim now. Please hold for just a moment. 
+
+*(hold music plays for about 30 seconds)* 
+
+**Agent:** Thank you for your patience, John. I’ve located your claim, and it looks like it’s currently in the processing stage. It should be finalized within the next 5 to 7 business days.
+
+**Member:** Okay, that’s good to know. Is there anything I need to do on my end to expedite the process?
+
+**Agent:** No, there’s nothing you need to do. Everything is already under review, and we’ll notify you via mail once it’s processed. If there are any issues, we’ll reach out to you.
+
+**Member:** Perfect! I appreciate the update. Also, can you tell me how I’ll know if my claim is denied or approved?
+
+**Agent:** Certainly! If the claim is approved, you’ll receive an Explanation of Benefits, which will detail what was covered, any out-of-pocket costs, and how much has been paid. If it’s"
+cc7e8d33-a823-4c1f-b5aa-2fb1961d63d0,2025-06-14 09:57:31,2025-06-14 10:00:37,186,1,108,27,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthPlus Insurance, my name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, this is John Davis. I have a billing issue I need help with.
+
+**Agent:** Hi John, I can certainly help you with that. Before we proceed, may I please verify your account? Can you provide me with your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is March 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you for that information, John. One moment please while I pull up your account.  *[HOLD]*
+
+**Agent:** Thank you for holding, John. I see your account now. What seems to be the issue with your billing?
+
+**Member:** I received a bill for $500, but I thought my co-pay for the last visit should have covered it. 
+
+**Agent:** I understand your concern. Let me take a moment to review your recent claims and the details of your last visit. *[PAUSE]* 
+
+**Agent:** I see here that there was a misunderstanding regarding the services rendered during your last appointment. It looks like there was an additional procedure billed that isn't covered under your co-pay.
+
+**Member:** Oh, I see. So, what can I do about that? I wasn’t aware of the additional procedure.
+
+**Agent:** I can help with that. First, I can assist you in appealing this charge if you believe it was billed incorrectly. We can start the process right now, or I can send you the necessary forms via email.
+
+**Member:** I would prefer to handle it over the phone if possible. What do I need to do?
+
+**Agent:** Absolutely! I'll fill out the appeal form on your behalf during this call. I just need you to confirm a few details."
+cb2cd1b5-de04-4cb3-9522-c83400dc4037,2025-06-19 14:18:31,2025-06-19 14:22:29,238,1,151,66,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling Healthy Life Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I’m calling because I have a question about my latest billing statement.
+
+**Agent:** Hi John! I’d be happy to help you with that. Can I please verify your date of birth and the last four digits of your Social Security number for security purposes?
+
+**Member:** Sure! My date of birth is July 15, 1985, and the last four digits of my SSN are 1234.
+
+**Agent:** Thank you for that information, John. Please hold for just a moment while I pull up your account. *[Hold]*
+
+**Agent:** Thanks for holding, John. I see your account here. It looks like your latest billing statement shows a balance of $300, but I’m noticing a discrepancy. Can you tell me what specific issue you’re seeing?
+
+**Member:** Yes, I was charged for a visit that I thought was covered. I went to see my primary care physician last month, and I thought I’d only have to pay a copay.
+
+**Agent:** I understand your concern. Let me look at the details of that claim. Just a moment, please. *[Hold]*
+
+**Agent:** Thanks for your patience, John. I have the information here. It seems that the claim for your visit was processed incorrectly, which is why you were billed the full amount instead of just the copay. 
+
+**Member:** Oh, that’s frustrating! So what can be done about it?
+
+**Agent:** No problem, John. I can initiate a correction for you right now. I’ll submit a request for a re-evaluation of that claim, which should resolve the billing issue. You should see a credit on your account within 7-10 business days.
+
+**Member:** That sounds good. Is there anything else I"
+effc52db-45b0-4d17-9151-cd870e51211e,2025-06-19 18:47:31,2025-06-19 18:51:31,240,2,159,19,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I’m a member, and I need help looking up a provider.
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we get started, can I please verify some information? Can you provide me with your member ID number?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you, John. And could you please confirm your date of birth?
+
+**Member:** It’s July 15, 1985.
+
+**Agent:** Great, thank you for that information. Just a moment while I pull up your account. *[Hold music]*
+
+**Agent:** Thank you for your patience, John. I have your account here. What type of provider are you looking for? For example, are you looking for a primary care physician, a specialist, or something else?
+
+**Member:** I need to find a primary care physician in my area.
+
+**Agent:** Of course! Can you please provide me with your zip code to narrow down the search?
+
+**Member:** Sure, it’s 90210.
+
+**Agent:** Thank you! Let me look up the primary care physicians available in that area. *[Hold music]*
+
+**Agent:** Thanks for holding, John. I found several primary care physicians near the 90210 area. One that I see is Dr. Jane Doe, located at 123 Health St. Would you like more details about her?
+
+**Member:** Yes, please! What are her office hours?
+
+**Agent:** Dr. Doe's office hours are Monday through Friday from 9 AM to 5 PM. They also offer telehealth appointments if that’s something you’d be interested in.
+
+**Member:** That sounds great! How can I schedule an appointment with her?
+
+**Agent:** You can schedule"
+878218bf-c639-4a01-b903-8493905c643c,2025-06-01 13:55:31,2025-06-01 13:59:09,218,1,97,107,"**Customer Service Call Transcript**
+
+**[Phone rings]**
+
+**Agent:** Thank you for calling HealthSecure Insurance, this is Sarah speaking. How can I assist you today?
+
+**Customer:** Hi Sarah, my name is Jennifer Thompson. I have a billing issue that I’d like to discuss.
+
+**Agent:** Hi Jennifer! I’d be happy to help you with that. Before we proceed, I’ll need to verify your identity. Can you please provide me with your member ID number?
+
+**Customer:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, Jennifer. And could you please confirm the date of birth on your account?
+
+**Customer:** It’s March 15, 1985.
+
+**Agent:** Great, thank you for that information. Let me pull up your account. Please hold for just a moment while I review your billing details. 
+
+**[Hold music plays for 30 seconds]**
+
+**Agent:** Thank you for your patience, Jennifer. I see your account here. Can you please explain the billing issue you’re encountering?
+
+**Customer:** Yes, I received the latest bill, and it shows a balance that I don’t think is correct. It includes a charge for a service I never received.
+
+**Agent:** I understand how concerning that can be. Let me take a closer look at the specific charges. Could you please tell me the service you’re referring to?
+
+**Customer:** It’s for a physical therapy session from last month. I never attended any sessions.
+
+**Agent:** Thank you for clarifying. I see the charge here. It looks like there was an error in processing your claim, which resulted in this charge being applied to your account. 
+
+**Customer:** Oh, so it’s not my fault then?
+
+**Agent:** Correct! It appears there was a mix-up on our end. I will submit a claim adjustment to remove that charge promptly.
+
+**Customer:** That would be great! How long will that take?
+
+"
+0e3e2477-bb85-4af2-a291-0f96fd286b5b,2025-06-20 23:46:31,2025-06-20 23:49:49,198,0,80,118,"**Transcript of Customer Service Call**  
+
+**Agent:** Thank you for calling HealthFirst Insurance, this is Sarah speaking. How can I assist you today?  
+
+**Member:** Hi Sarah, my name is John Doe, and I’m a member. I need help with finding a provider in my area.  
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, could you please verify your date of birth and the last four digits of your Social Security number?  
+
+**Member:** Sure! My date of birth is July 15, 1985, and the last four digits are 1234.  
+
+**Agent:** Thank you, John. Just a moment while I pull up your account.  
+
+*(Agent puts the member on hold)*  
+
+**Agent:** Thank you for your patience, John. I have your account pulled up. Can you tell me the type of provider you’re looking for?  
+
+**Member:** I’m looking for a primary care physician, preferably one who is accepting new patients.  
+
+**Agent:** Got it! And what is your zip code? This will help me narrow down the search.  
+
+**Member:** It’s 90210.  
+
+**Agent:** Thank you! Let me check for primary care physicians in that area who accept HealthFirst Insurance. Please hold on for just a moment.  
+
+*(Agent puts the member on hold again)*  
+
+**Agent:** Thanks for holding, John. I found several primary care physicians in the 90210 area who are accepting new patients. Would you like me to give you the names and contact information?  
+
+**Member:** Yes, please! That would be great.  
+
+**Agent:** Alright, here are a few options:  
+1. Dr. Emily Roberts, located at 123 Wellness St. You can reach her office at (555) 123-4567.  
+2. Dr. Michael Chen, located at 456 Health Ave. His"
+594d9384-56f5-4447-a6a0-d20b640de181,2025-05-27 07:19:31,2025-05-27 07:24:09,278,1,165,74,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance, this is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I’m calling to ask about my benefits for a recent doctor’s visit.
+
+**Agent:** Hi John, I’d be happy to help you with that. Before we dive in, could you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure! My date of birth is July 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. One moment while I pull up your account. [**Hold**]
+
+**Agent:** Thank you for your patience, John. I have your account up now. What specific benefits would you like to know about regarding your recent visit?
+
+**Member:** I went to see my primary care doctor last week, and I’m just trying to figure out how much is covered under my plan.
+
+**Agent:** Got it. Let me check your benefits for primary care visits. [**Pause as agent retrieves information**] Okay, I see here that your plan covers 80% of the costs after your deductible is met. 
+
+**Member:** That sounds good. What about the deductible amount? I’m not quite sure what it is.
+
+**Agent:** Your annual deductible is $1,500. Since you’ve met $500 of that amount this year, you are responsible for the remaining $1,000 before your insurance starts covering 80%.
+
+**Member:** So, if my doctor’s visit was $200, and I still have $1,000 left on my deductible, I would pay the full $200?
+
+**Agent:** Exactly. You would pay the full amount of the visit until your deductible is met. Once you meet it, you'll only be responsible for 20% of the costs for future visits.
+
+**"
+6eb6a09a-a6a8-403c-b0a5-13bf459316fa,2025-06-05 06:38:31,2025-06-05 06:42:38,247,3,165,-47,"**Transcript of Customer Service Call - Health Insurance Billing Issue**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Doe. I’m calling because I have a question about my latest bill. I think there’s a mistake.
+
+**Agent:** I’m sorry to hear that, John. I’d be happy to help you with that. For verification purposes, could you please provide me with your member ID number?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Let me pull up your account. Please hold for just a moment. 
+
+*(Hold music plays for 30 seconds)*
+
+**Agent:** Thank you for your patience, John! I have your account pulled up. Can you please tell me what specific issue you’re seeing on your bill?
+
+**Member:** Yes, I noticed that I was charged for a visit to my doctor, but I thought that was covered under my plan. It says I owe $150.
+
+**Agent:** I understand your concern. Let me take a closer look at the details of that charge. One moment, please.
+
+*(Hold music plays for 20 seconds)*
+
+**Agent:** Thanks for holding, John. It appears that the charge for your doctor visit was processed incorrectly due to a coding error from the provider. I will have that adjusted immediately.
+
+**Member:** Oh, that’s a relief! So, what will happen next?
+
+**Agent:** We will issue a reversal of that $150 charge, and you should see the adjustment reflected on your next billing statement. Additionally, I’ll send you a confirmation email once that’s processed.
+
+**Member:** That sounds great. How long will it take for the adjustment to show up?
+
+**Agent:** Typically, it takes about 7 to 10 business days for the adjustment to reflect on your account. If you do not see it by"
+01e0e3a9-c45b-4f17-a428-140576d58c9c,2025-06-12 14:34:31,2025-06-12 14:39:23,292,1,201,47,"**Transcript of Customer Service Call: U.S. Health Insurance Member**
+
+**Agent:** Thank you for calling HealthFirst Insurance, this is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I have a question about my benefits.
+
+**Agent:** Hi John! I’d be happy to help you with that. For verification purposes, could you please provide me with your member ID or the last four digits of your Social Security number?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. One moment while I pull up your information. (pause) 
+
+**Agent:** I appreciate your patience. I have your information here. What specific benefit question do you have today?
+
+**Member:** I wanted to know if my plan covers mental health services. I've been considering therapy sessions.
+
+**Agent:** Yes, John, your plan does cover mental health services, including therapy sessions. You have a copay of $30 per visit for in-network providers. Would you like me to provide you with a list of in-network therapists?
+
+**Member:** Yes, that would be great! Also, do I need a referral to see a therapist?
+
+**Agent:** For your specific plan, a referral is not required to see a therapist. You can choose any in-network provider directly. Let me find that list for you. (pause) 
+
+**Agent:** Thank you for holding, John. I’ve found a list of in-network therapists in your area. I can email that to you or read off a few names right now. How would you prefer?
+
+**Member:** Could you please email it to me? That would be easier.
+
+**Agent:** Absolutely! What’s the best email address to send that to?
+
+**Member:** It’s johnt123@email.com.
+
+**Agent:** Got it! I’ll send that list over to you right now. Is there anything else you’d like to know while I"
+f9d198c4-3d52-4fc9-a68b-85cf8eab1724,2025-06-01 09:56:31,2025-06-01 10:00:34,243,2,168,53,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthGuard Insurance, my name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, this is John Smith. I’m trying to find a provider in my network. 
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, can I please have your member ID number for verification?
+
+**Member:** Sure, it's 123456789.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account. [*pause*] 
+
+**Agent:** Great, I have your information here. Can you also confirm your date of birth for me?
+
+**Member:** Yes, it's June 15, 1985.
+
+**Agent:** Perfect, thank you for that. Now, what type of provider are you looking for? Is it a primary care physician, specialist, or something else?
+
+**Member:** I'm looking for a primary care physician.
+
+**Agent:** Got it! And do you have a preferred location or zip code where you’d like to find one?
+
+**Member:** Yes, I live in Austin, Texas, so somewhere close to my area would be best.
+
+**Agent:** Thank you. Please hold for just a moment while I search for primary care physicians in your network in Austin. [*hold music plays*]
+
+**Agent:** [*after hold*] Thank you for your patience, John. I found several primary care providers in your network located in Austin. Would you like me to list them for you?
+
+**Member:** Yes, please!
+
+**Agent:** Alright, here are a few options: 
+1. Dr. Emily Rivera, located on Main Street. 
+2. Dr. John Lee, near the Round Rock area.
+3. Dr. Amanda Chen, close to downtown.
+
+Would you like the contact information for any of these providers?
+
+**Member:** Yes, can you give me Dr. Emily Rivera"
+17ba2bbd-b65c-48c0-933b-1987f76068e1,2025-06-12 21:19:31,2025-06-12 21:22:51,200,2,90,80,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah, how can I assist you today?
+
+**Member:** Hi Sarah, this is John Smith. I’m calling to check the status of a claim I submitted last month. 
+
+**Agent:** Absolutely, John! I can help you with that. For verification, could you please provide me with your member ID number?
+
+**Member:** Sure, it’s 123456789.
+
+**Agent:** Thank you, John. Can you also confirm your date of birth for me?
+
+**Member:** Yes, it's January 15, 1985.
+
+**Agent:** Great, thank you for that information. Just a moment while I pull up your claim status. *[Hold music plays]*
+
+**Member:** No problem, take your time.
+
+**Agent:** Thank you for holding, John. I have your claim information here. It looks like your claim was submitted on September 10th and is currently under review. 
+
+**Member:** Under review? How long does that usually take?
+
+**Agent:** Typically, the review process can take up to 14 business days. However, it looks like we’re currently experiencing a slight delay due to high volume. 
+
+**Member:** I see. So, is there anything I can do to expedite the process?
+
+**Agent:** Unfortunately, we can’t expedite the review process, but I can assure you that our claims team is working diligently to process it as quickly as possible. You should receive a notification once it’s completed.
+
+**Member:** Okay, I understand. Is there a way to check on the status online?
+
+**Agent:** Yes, you can log into your member account on our website, and you’ll find updates on all your claims under the “Claims” section. 
+
+**Member:** Perfect! I’ll do that. Is there anything else I should know about this claim?
+
+**Agent:** Just that you can reach out to us anytime if"
+d1658785-6101-4047-93d6-178fe4be0224,2025-06-14 03:38:31,2025-06-14 03:42:47,256,3,175,-66,"**Transcript of Customer Service Call: Health Insurance Member Inquiry**
+
+**Agent:** Thank you for calling HealthSecure Insurance. My name is Lisa. How can I assist you today?
+
+**Member:** Hi Lisa, this is John Smith. I have a question about my benefits.
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, could you please verify your date of birth and your member ID?
+
+**Member:** Sure! My date of birth is January 15, 1985, and my member ID is 123456789.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account... (pause) Okay, I have your information here. What specific question do you have about your benefits?
+
+**Member:** I wanted to know if my plan covers chiropractic services. I’ve been experiencing some back pain and was thinking of seeing a chiropractor.
+
+**Agent:** Let me check that for you. Please hold for just a moment. (hold music plays)
+
+**Agent:** Thanks for holding, John. I’ve confirmed that your plan does cover chiropractic services, but it is subject to a $25 copayment per visit. You’re allowed up to 12 visits per year.
+
+**Member:** That’s great to know! Is there a network of chiropractors I need to visit, or can I go to any chiropractor?
+
+**Agent:** You’ll want to visit a chiropractor within our network to get the full benefits. I can send you a list of in-network providers via email or direct you to our website where you can find them. 
+
+**Member:** An email would be perfect, thank you!
+
+**Agent:** Sure thing! Can you confirm your email address for me?
+
+**Member:** Yes, it’s johnsmith@email.com.
+
+**Agent:** Got it! I’ll send that list right away. Is there anything else I can assist you with today?
+
+**Member:** No, that covers everything. I really appreciate your help"
+4dc6b2c9-8882-4145-a21b-147e04b3d6b5,2025-06-12 00:09:31,2025-06-12 00:13:46,255,3,102,105,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthWise Insurance. This is Emily speaking. How can I assist you today?
+
+**Member:** Hi Emily, this is Sarah Johnson. I’m a member and I’d like to find a provider in my area.
+
+**Agent:** Hello, Sarah! I’d be happy to help you with that. To get started, can I please have your member ID or the last four digits of your Social Security number for verification purposes?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, Sarah. One moment while I verify your information… (pause) Great, I have you verified. How can I assist you with the provider lookup? Are you looking for a specific type of provider?
+
+**Member:** Yes, I need to find a primary care physician. I just moved to Denver.
+
+**Agent:** Got it! Let me pull up the list of primary care physicians that are available in your new area. Please hold for just a moment while I gather the information. (Hold)
+
+**[Hold Music Playing for 30 seconds]**
+
+**Agent:** Thank you for holding, Sarah. I appreciate your patience. I found several primary care physicians in Denver who are in-network with your plan. Would you like me to provide their names and contact information?
+
+**Member:** Yes, that would be great!
+
+**Agent:** Alright, here are a few options: 
+1. **Dr. Jane Smith** - Located at 1234 Maple St, Denver. Phone: (303) 555-0199.
+2. **Dr. Michael Lee** - Located at 5678 Oak St, Denver. Phone: (303) 555-0123.
+3. **Dr. Emily Chen** - Located at 9101 Pine St, Denver. Phone: (303) 555-0145.
+
+All of these providers are accepting new patients and are in your network.
+
+**"
+c7390edc-a137-4237-a163-004c275845de,2025-05-24 12:57:31,2025-05-24 13:02:11,280,1,171,55,"**Transcript of Customer Service Call for Health Insurance Claim Status**
+
+**Customer:**  
+*Dialing...*  
+*Ring...*  
+*Ring...*  
+
+**Agent:**  
+""Thank you for calling HealthSecure Insurance. My name is Sarah. How can I assist you today?""
+
+**Customer:**  
+""Hi Sarah, my name is John Thompson. I’m calling to check on the status of a claim I submitted last month.""
+
+**Agent:**  
+""Of course, John! I can help you with that. For security purposes, could you please provide me with your member ID number?""
+
+**Customer:**  
+""Sure, it’s 987654321.""
+
+**Agent:**  
+""Thank you, John. Can you also confirm your date of birth for me?""
+
+**Customer:**  
+""Yes, it's January 15, 1985.""
+
+**Agent:**  
+""Great, thank you for that information. One moment while I pull up your account.""  
+*...*  
+*Hold Music Plays*  
+*...*  
+""Thanks for your patience, John. I have your claim information right here.""
+
+**Customer:**  
+""No problem, take your time.""
+
+**Agent:**  
+""I see that your claim for the medical procedure done on September 20th is still pending review. It was submitted to our processing team, and they are currently waiting for some additional information from your healthcare provider.""
+
+**Customer:**  
+""Okay, can you tell me what information they're waiting for specifically?""
+
+**Agent:**  
+""Yes, they need clarification on the diagnosis code used in the claim submission. I would recommend contacting your provider to ensure they send the necessary information to us as soon as possible.""
+
+**Customer:**  
+""Got it. How long does this process usually take once they send it over?""
+
+**Agent:**  
+""Once we receive the requested information, the claim will be reviewed within 5 to 7 business days. After that, you’ll receive a notification about the outcome.""
+
+**Customer:**"
+604bffcf-8f42-40f3-80e0-8ba0318ba192,2025-06-10 20:10:31,2025-06-10 20:15:15,284,3,160,73,"**Transcript of Customer Service Call: Provider Lookup Inquiry**
+
+**Agent:** Thank you for calling HealthCare Plus Member Services. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah! I’m looking to find a provider in my network. Can you help me with that?
+
+**Agent:** Absolutely! I can help you with that. Before we proceed, could you please provide me with your member ID or the phone number associated with your account for verification?
+
+**Member:** Sure! My member ID is 123456789.
+
+**Agent:** Thank you for that. One moment while I pull up your account… [pause]… Great! I have your information here. Can you please verify your date of birth for me?
+
+**Member:** Yes, it’s May 15, 1985.
+
+**Agent:** Perfect, thank you! Now, what kind of provider are you looking for? Is it a primary care physician, a specialist, or something else?
+
+**Member:** I’m looking for a primary care physician.
+
+**Agent:** Got it. And what city or zip code should I search in?
+
+**Member:** I live in Denver, Colorado. The zip code is 80220.
+
+**Agent:** Thank you! I’ll just take a moment to find some options for you. Please hold while I look that up. [**Hold Music**]
+
+**[Hold for 30 seconds]**
+
+**Agent:** Thank you for your patience! I found several primary care providers in your area that are in-network. Would you like me to list them for you?
+
+**Member:** Yes, please!
+
+**Agent:** Here are a few options:  
+1. **Dr. Jane Smith** - Address: 123 Health St., Denver, CO 80220 - Phone: (303) 555-0123  
+2. **Dr. John Doe** - Address: 456 Wellness Ave., Denver, CO 80220 - Phone: (303)"
+eef94a6d-ec43-4cfb-9df4-b48af4a98e28,2025-06-21 00:39:31,2025-06-21 00:43:49,258,2,108,32,"**Transcript of Customer-Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I have a billing issue I need help with.
+
+**Agent:** Hi John! I’d be happy to help you with that. For verification purposes, can I please have your member ID or the last four digits of your Social Security number?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Let me pull up your account. *(pause for a few moments)* Okay, I’ve got your account information here. How can I assist you with your billing issue?
+
+**Member:** Well, I noticed that my last bill was significantly higher than usual. It was over $300, and I usually only pay around $150. I’m not sure why there’s such a big difference.
+
+**Agent:** I understand your concern, John. Let me take a look at the details of your recent bill. Please hold for just a moment while I review that for you. *(Hold music plays)*
+
+**(Hold Music for 30 seconds)**
+
+**Agent:** Thank you for holding, John. I’m back. I see that the increase in your bill is due to a recent claim that was processed for a specialist visit. It looks like your copay was higher than anticipated, which increased the total.
+
+**Member:** That makes sense, but I wasn’t aware that my copay would change. Is there a way to get more information about this?
+
+**Agent:** Absolutely! I can send you a detailed breakdown of your claims to your email. Would that be okay?
+
+**Member:** Yes, that would be really helpful. Thank you!
+
+**Agent:** No problem at all! Just to confirm, can I have the email address you’d like me to send it to?
+
+**Member:** Sure, it’s john.smith@email.com"
+ca38e098-bb68-4246-bd67-31d59319c6f2,2025-06-07 23:07:31,2025-06-07 23:10:46,195,2,130,-41,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance, this is Samantha speaking. How can I assist you today?
+
+**Customer:** Hi Samantha, my name is John Smith, and I’m calling to check the status of a claim I submitted last month.
+
+**Agent:** Of course, John. I can help you with that. For verification purposes, could you please provide me with your member ID number?
+
+**Customer:** Sure, it’s 123456789.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account.  *(pause, typing)*  Alright, I see your information here. Can you also confirm your date of birth, please?
+
+**Customer:** It’s March 15, 1985.
+
+**Agent:** Great, thank you for that information. Now, let’s take a look at your claim status. Please hold for just a moment while I retrieve the details. *(hold music plays)* 
+
+**[Hold: 30 seconds]**
+
+**Agent:** Thank you for your patience, John. I have your claim information right here. The claim you submitted on September 15 has been processed, and it was approved for payment.
+
+**Customer:** That’s good to hear! When can I expect the payment?
+
+**Agent:** The payment is scheduled to be issued by the end of this week. You should see it in your account within 3 to 5 business days after that.
+
+**Customer:** Perfect! So, I can expect it by next week then?
+
+**Agent:** Yes, exactly. If for any reason you don’t see it by then, feel free to give us another call.
+
+**Customer:** Will do! Thanks for the help, Samantha. One more question—can I check my claim status online?
+
+**Agent:** Absolutely! You can log into your member portal on our website, and all your claim statuses will be listed there along with any updates. 
+
+**Customer:** Awesome!"
+e6c19e18-5232-40a5-bc2a-695f123e54aa,2025-05-23 12:49:31,2025-05-23 12:54:25,294,0,200,94,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthyLife Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I’m a member of your health plan, and I need help with finding a provider in my area.
+
+**Agent:** Of course, John! I’d be happy to help you with that. Before we proceed, could you please verify your member ID or your date of birth for security purposes?
+
+**Member:** Sure, my member ID is 123456789, and my date of birth is January 15, 1985.
+
+**Agent:** Thank you, John. One moment please while I pull up your account. [**Hold**] 
+
+**Agent:** Thank you for holding, John. I have your information here. Can you let me know which type of provider you’re looking for? For example, are you seeking a primary care physician or a specialist?
+
+**Member:** I’m looking for a primary care physician. I just moved to a new area, and I need to find someone nearby.
+
+**Agent:** I can help with that. Could you please provide me with your zip code?
+
+**Member:** Sure, it’s 90210.
+
+**Agent:** Thank you! Let me look up the available primary care physicians in that area. One moment, please. [**Hold**]
+
+**Agent:** Thanks for your patience, John. I found several primary care physicians in the 90210 area. Here are a couple of options: Dr. Emily Carter at HealthyLife Medical Group and Dr. Michael Green at Family Health Clinic. Would you like their contact information?
+
+**Member:** Yes, please! That would be great.
+
+**Agent:** Alright. Dr. Emily Carter's office number is (555) 123-4567, and she’s accepting new patients. Dr. Michael Green’s office can be reached at (555) 987-6543"
+dea06e41-b86f-4acf-80da-9571c9f205a3,2025-06-10 04:01:31,2025-06-10 04:05:49,258,1,156,81,"**Customer Service Call Transcript**
+
+---
+
+**Agent:** Thank you for calling HealthSecure Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Thompson. I'm calling because I've noticed a billing issue on my last statement.
+
+**Agent:** Hi John! I’d be happy to help you with that. For verification purposes, could you please provide me with your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is June 15, 1985, and the last four of my SSN are 1234.
+
+**Agent:** Thank you, John. One moment while I pull up your account. (Pause for a few seconds) 
+
+**Agent:** I see your account here. Can you please tell me more about the billing issue you’re experiencing?
+
+**Member:** Yes, it looks like I was charged $250 for a doctor’s visit, but I thought I had a copay of only $20.
+
+**Agent:** I understand your concern. Let me check the details of that charge. (Pause for a few seconds) 
+
+**Agent:** It appears that the $250 charge was for an out-of-network provider visit. Your plan does have a higher out-of-pocket cost when seeing out-of-network doctors. 
+
+**Member:** Oh, I didn't realize that. I thought I could see any doctor. 
+
+**Agent:** I understand how that could be confusing. Your plan does cover in-network services at a lower rate. If you choose to see an out-of-network provider, the costs can be higher, as you've experienced.
+
+**Member:** That makes sense. Is there any way to appeal this charge or get some assistance with it?
+
+**Agent:** Unfortunately, since the service was provided by an out-of-network provider, we can’t reverse the charge. However, I can help you find in-network providers for future visits to avoid these higher costs. Would you like"
+175020f5-feec-4030-81ca-decd630f1948,2025-06-11 00:51:31,2025-06-11 00:55:28,237,1,156,27,"**Transcript of Customer Service Call: Billing Inquiry**
+
+**Agent:** Thank you for calling HealthSecure Insurance. This is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Stevens. I’m calling because I have a billing issue that I need help with.
+
+**Agent:** Hi John! I’d be happy to help you with that. Before we proceed, can you please provide me with your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Just a moment while I pull up your account. *[Pause]* Okay, I have your account here. Can you please tell me a bit more about the billing issue you're experiencing?
+
+**Member:** I received a bill for $300 for a doctor’s visit that I thought was fully covered under my plan. I’m not sure why I’m being charged.
+
+**Agent:** I understand your concern. Let me take a quick look at the details of that claim. *[Hold]* Please hold for just a moment while I check that for you.
+
+**[Hold for 45 seconds]**
+
+**Agent:** Thank you for holding, John. I appreciate your patience. I’ve reviewed your claim, and it appears that the visit you had was indeed covered, but there was a billing error from the provider's end that resulted in the incorrect charge. 
+
+**Member:** Oh, that makes sense. So what happens now?
+
+**Agent:** We will need to correct this error. I will submit a request to reprocess the claim on your behalf, which should remove that charge from your account. You should see an adjustment on your next billing statement, usually within the next 1-2 billing cycles.
+
+**Member:** Great! Thank you for clarifying that. Is there anything else I need to do?
+
+**Agent:** No, you don’t have to do anything else. I"
+8fa95474-c551-418e-ad6d-4c0fe484ba5d,2025-06-10 13:23:31,2025-06-10 13:27:30,239,1,130,75,"**Transcript of Customer Service Call**
+
+**[Agent]:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**[Customer]:** Hi, Sarah. This is John Miller. I’m calling to check the status of my recent claim. 
+
+**[Agent]:** Of course, John! I can help you with that. Before we proceed, can I please verify some information? Can you provide me with your member ID?
+
+**[Customer]:** Sure, it’s 123456789.
+
+**[Agent]:** Thank you! And could you please confirm your date of birth?
+
+**[Customer]:** It’s March 15, 1985.
+
+**[Agent]:** Great, thank you for that information. One moment while I pull up your account. *[Hold music plays]*
+
+**[Agent]:** Thank you for holding, John. I have your claim details here. Could you remind me which claim you’re inquiring about?
+
+**[Customer]:** Yes, it was for a doctor’s visit I had on October 5th.
+
+**[Agent]:** Alright, let me check the status of that claim for you. *[Pause]* It looks like your claim is currently under review. It was submitted to our processing team on October 7th.
+
+**[Customer]:** Under review? How long does that usually take?
+
+**[Agent]:** Typically, claims under review take about 7 to 10 business days to process. However, it can sometimes take a bit longer if we require additional information from your healthcare provider.
+
+**[Customer]:** I see. Is there anything I need to do on my end?
+
+**[Agent]:** Not at the moment. We’ll reach out to you directly if we need any additional information. If you’d like, I can set a reminder for you to check back with us in a week or so.
+
+**[Customer]:** That would"
+1cb98e79-4fab-454d-a2e1-4853f802b2b4,2025-05-31 07:59:31,2025-05-31 08:03:36,245,3,108,77,"**Transcript of Customer Service Call**
+
+**Agent**: Thank you for calling HealthCare Plus. This is Sarah speaking. How can I assist you today?
+
+**Member**: Hi, Sarah! I’m trying to find out how I can look up a provider that accepts my insurance. 
+
+**Agent**: I’d be happy to help you with that! Can I start by verifying some information? Could you please provide me with your full name and date of birth?
+
+**Member**: Sure! My name is John Smith, and my date of birth is April 15, 1985.
+
+**Agent**: Thank you, John. Can you also provide me with your member ID number?
+
+**Member**: Yes, it’s 123456789.
+
+**Agent**: Great! Thank you for that information. One moment while I pull up your account. [**HOLD**] 
+
+**[Approximately 30 seconds later]**
+
+**Agent**: Thanks for holding, John. I have your account pulled up now. 
+
+**Member**: No problem!
+
+**Agent**: To look up a provider who accepts your insurance, you can visit our website at www.healthcareplus.com. There, you’ll find a “Provider Lookup” tool. Would you like me to walk you through it?
+
+**Member**: Yes, that would be really helpful!
+
+**Agent**: Absolutely! First, go to the homepage and click on the “Find a Provider” tab at the top. 
+
+**Member**: Got it. 
+
+**Agent**: Once you’re there, you’ll see a search box where you can enter the provider’s name, specialty, or location. Make sure to select your plan type from the drop-down menu to narrow down your results.
+
+**Member**: Okay, I see that. What if I can’t find a provider?
+
+**Agent**: If you’re having trouble, you can also call our dedicated provider line at 1-800"
+3599fa61-da9e-4f27-b28a-f33ae7555743,2025-05-23 10:40:31,2025-05-23 10:44:21,230,3,126,-34,"**Transcript of a Customer Service Call**
+
+**Agent:** Thank you for calling HealthSafe Insurance. This is Jessica speaking. How can I assist you today?
+
+**Member:** Hi Jessica, my name is Tom Reynolds. I’m a member and I need some help looking for a provider in my area.
+
+**Agent:** Of course, Tom! I’d be happy to help you with that. Can I please verify your membership details? Could you provide me with your member ID?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, Tom. For security purposes, can you also provide me with your date of birth?
+
+**Member:** Yes, it’s April 15, 1985.
+
+**Agent:** Great, thank you for that information. Just a moment while I pull up your account. *(hold)*
+
+**[Hold for approximately 30 seconds]**
+
+**Agent:** Thank you for your patience, Tom. I have your information now. What type of provider are you looking for? Are you in need of a primary care physician, specialist, or something else?
+
+**Member:** I’m looking for a primary care physician.
+
+**Agent:** Got it. Can you please provide me with your zip code or city so I can find providers near you?
+
+**Member:** Sure, I live in Springfield, zip code 62701.
+
+**Agent:** Thank you! I'll look up primary care physicians in that area who are in-network for you. One moment please. *(hold)*
+
+**[Hold for approximately 20 seconds]**
+
+**Agent:** Thanks for waiting, Tom. I found several in-network primary care physicians in Springfield. One option is Dr. Sarah Collins, located at 123 Health St. Her office number is (555) 123-4567. Would you like me to provide more options or details?
+
+**Member:** That sounds great! Can you give me another option?
+
+**Agent:** Certainly! Another provider is Dr."
+4ea41c9a-6a16-4997-8c41-8c8339b6f0a7,2025-06-19 18:59:31,2025-06-19 19:04:05,274,2,163,29,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthWise Insurance. This is Sarah speaking. How can I help you today?
+
+**Member:** Hi Sarah, my name is John Smith. I'm a member and I need some assistance with looking up a provider.
+
+**Agent:** Hi John! I'd be happy to help you with that. Before we proceed, could I please verify your account? Can you provide me with your member ID and date of birth?
+
+**Member:** Sure! My member ID is 123456789, and my date of birth is January 15, 1985.
+
+**Agent:** Thank you, John. Let me check that information. *(pause for verification)* Okay, I’ve confirmed your account. How can I assist you with the provider lookup today?
+
+**Member:** I’m trying to find a primary care physician in my area. I live in Springfield.
+
+**Agent:** Great! I can help you with that. Do you have any specific preferences, like a certain gender or specialty?
+
+**Member:** I’d prefer a female doctor if possible. 
+
+**Agent:** Got it! Please hold for just a moment while I search for available female primary care physicians in Springfield. *(hold music plays)*
+
+**Agent:** Thank you for your patience, John. I found several options for you. There are four female primary care physicians accepting new patients in your area. Would you like their names and contact information?
+
+**Member:** Yes, please!
+
+**Agent:** Alright, here are the details:  
+1. **Dr. Emily Parker** - Phone: (555) 123-4567  
+2. **Dr. Sarah Johnson** - Phone: (555) 234-5678  
+3. **Dr. Linda Thompson** - Phone: (555) 345-6789  
+4. **Dr. Maria Gonzalez** - Phone: (555) 456-7890  
+
+**Member:** Thank you! Do you know"
+a7d792c5-548b-43de-8fe6-790902d5a9ec,2025-05-30 17:45:31,2025-05-30 17:50:14,283,2,190,23,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, this is John Matthews. I’d like to check the status of my recent claim.
+
+**Agent:** Absolutely, John! I can help you with that. For verification purposes, could you please provide me with your policy number and the date of the claim?
+
+**Member:** Sure! My policy number is 123456789, and the claim was submitted on September 15th.
+
+**Agent:** Thank you, John. Just a moment while I pull up your information. *(Hold)*
+
+**Agent:** Thank you for holding, John. I see your claim was received on September 15th, and it is currently being processed. 
+
+**Member:** Great! Do you have an estimated time for when I can expect a decision?
+
+**Agent:** It typically takes about 14 business days for claims to be processed. Since you submitted it on September 15th, you should expect to hear back by the end of this week.
+
+**Member:** That’s helpful, thank you! Can you tell me if there were any issues with the claim?
+
+**Agent:** No issues have been noted so far. Everything appears to be in order. If there were any problems, you would receive a notification directly from us.
+
+**Member:** Awesome! And if I don't hear anything by the end of the week, how should I follow up?
+
+**Agent:** If you don’t hear back by then, you can either call us again using the same number or check your claim status online through our member portal.
+
+**Member:** Perfect! Do you have the website address for that?
+
+**Agent:** Yes, it’s www.healthfirstinsurance.com/member. You can log in with your account to check your claim status anytime.
+
+**Member:** Thank you for that information. I really appreciate your help!
+
+**Agent:** You’re very welcome,"
+555179e2-a18f-4e66-bfab-9e80f3a47190,2025-05-22 17:54:31,2025-05-22 17:59:23,292,1,194,67,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling HealthSecure. This is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, this is John Smith. I’m calling to check the status of a claim I submitted last month.
+
+**Agent:** Hi John! I can definitely help you with that. Before we proceed, I’ll need to verify some information. Can you please provide me with your member ID?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. And can you please confirm your date of birth?
+
+**Member:** Yes, it’s March 15, 1985.
+
+**Agent:** Great, thank you for that information. Just one moment while I pull up your claim status. *[Hold]*
+
+**Member:** Sure, take your time.
+
+**Agent:** Thank you for holding, John. I have your claim details here. The claim was submitted on September 15th for your recent doctor visit. It’s still under review, but it looks like it should be finalized by the end of this week.
+
+**Member:** Oh, okay. I was starting to worry since it’s been almost a month. Is there anything I need to do on my end to speed up the process?
+
+**Agent:** No need to worry! Everything is in order on our end. Sometimes claims take a little longer due to the review process, especially if additional information is needed. However, I can assure you that we’re actively working on it.
+
+**Member:** That’s a relief to hear. Thank you for clarifying that. 
+
+**Agent:** You’re welcome! If you want, I can set a reminder to follow up with you next week to check if there are any updates.
+
+**Member:** Yes, that would be great. I’d appreciate that.
+
+**Agent:** Perfect! I will schedule a follow-up call for next Wednesday. Is there a specific time that works best for you"
+4e4e0a87-6250-4ec3-8577-af8ce50afbd9,2025-06-02 21:57:31,2025-06-02 22:01:16,225,1,111,57,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Smith. I’m calling about a billing issue I noticed on my last statement.
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we proceed, could you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure, my date of birth is January 15, 1980, and the last four digits are 1234.
+
+**Agent:** Thank you for that information, John. Let me pull up your account. (pause) One moment, please. *[HOLD]*
+
+**Agent:** Thanks for your patience, John. I see that you have a billing discrepancy for the month of September. Can you tell me more about what you noticed on your statement?
+
+**Member:** Yes, I was charged an extra $150, and I’m not sure why. I thought my premium was supposed to be $300, and now it’s showing $450.
+
+**Agent:** I understand how concerning that can be. Let me check the details on that charge. (pause) Okay, I see that the extra charge is due to a late payment fee. It looks like your last payment was processed after the due date. 
+
+**Member:** Oh, I didn’t realize that. I thought I had made it on time. Is there any way to waive that fee?
+
+**Agent:** Let me check if there are any available options for you. (pause) It appears that since this is your first late payment and you have been a loyal member for over two years, I can waive that late fee for you this time.
+
+**Member:** Really? That would be great! Thank you so much.
+
+**Agent:** You’re welcome! I will process that waiver right now. You’ll see the adjustment"
+9b92b35e-a060-478f-bdfe-be8d2e4a4a2d,2025-06-17 23:56:31,2025-06-18 00:00:39,248,1,151,67,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthPlus Insurance! My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Thompson, and I have a question about my benefits.
+
+**Agent:** Hi, John! I’d be happy to help you with that. Before we get started, I need to verify some information. Can you please provide your member ID number?
+
+**Member:** Sure, my member ID is 567890123.
+
+**Agent:** Thank you, John. Can you also confirm your date of birth?
+
+**Member:** It’s April 15, 1985.
+
+**Agent:** Great, thank you for that information. One moment while I pull up your account. *[Hold]*
+
+**Agent:** Thank you for holding, John. I have your account pulled up now. How can I assist you with your benefits today?
+
+**Member:** I was looking at my plan details, and I’m confused about what preventive services are covered. Can you clarify?
+
+**Agent:** Absolutely! Under your plan, preventive services such as annual check-ups, vaccinations, and screenings are covered at 100% when you use an in-network provider. This means you won’t have any out-of-pocket costs for these services.
+
+**Member:** That’s helpful! Are there any specific screenings that I should be aware of?
+
+**Agent:** Yes, good question! For adults, the routine screenings typically include cholesterol tests, blood pressure checks, and diabetes screenings. For women, there are additional services like mammograms and cervical cancer screenings included. It’s best to check with your doctor for any personalized recommendations.
+
+**Member:** Okay, that sounds good. And what about age limits for these screenings? 
+
+**Agent:** Generally, age limits vary depending on the type of screening. For example, mammograms are recommended starting at age 40, while cholesterol screening typically starts at age 35 for men and 45 for"
+273a98c8-f80e-4eba-b6f4-29016818848d,2025-06-21 00:01:31,2025-06-21 00:05:52,261,0,120,141,"**Customer Service Call Transcript**
+
+**Customer:** Hi, I’d like to check the status of my claim, please.
+
+**Agent:** Hello! Thank you for calling HealthFirst Insurance. My name is Sarah. How can I help you today?
+
+**Customer:** Hi Sarah, I’m looking to get an update on my recent claim. It was submitted about two weeks ago.
+
+**Agent:** Of course! I’ll be happy to help you with that. First, can I have your name and date of birth for verification?
+
+**Customer:** Sure! My name is John Smith, and my date of birth is March 14, 1985.
+
+**Agent:** Thank you, John. One moment while I pull up your information. *[pause]*
+
+**Agent:** Can you please confirm your policy number for me?
+
+**Customer:** Yes, it's 123-456-789.
+
+**Agent:** Thank you for that information. Let me just check the status of your claim. *[pause]*
+
+**Agent:** I see here that your claim was received on October 5th, and it’s currently being processed. 
+
+**Customer:** Okay, that sounds good. Do you have an estimated time frame for when I might hear back?
+
+**Agent:** Typically, it takes about 7 to 10 business days for claims to be processed. Since your claim was submitted two weeks ago, it should be reviewed shortly. 
+
+**Customer:** So, it should be resolved soon then?
+
+**Agent:** Yes, you should receive an update by the end of this week at the latest. If there are any issues, we’ll reach out to you directly.
+
+**Customer:** Alright, that’s reassuring. Just to confirm, will I receive the update via email or a phone call?
+
+**Agent:** You will receive an email notification with the details of your claim status. Make sure to check your spam folder just in case!
+
+**Customer:** I will do that, thank you! Is there"
+0d149255-af58-4d2e-aa3b-e90be7c3fea6,2025-06-07 12:35:31,2025-06-07 12:38:53,202,2,100,4,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance! This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi Sarah, this is Mark Johnson. I’m calling to check the status of my recent claim. 
+
+**Agent:** Hi Mark! I’d be happy to help you with that. Before we get started, can you please verify your date of birth and the last four digits of your Social Security number?
+
+**Member:** Sure! My date of birth is April 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you for that information, Mark. Just a moment while I pull up your account... *(pause)* ... Okay, I have your account here. Can you please provide me with the claim number for the one you’re inquiring about?
+
+**Member:** Yes, it’s 567890.
+
+**Agent:** Great, thank you! Let me take a quick look at the status of claim number 567890. Please hold for just a moment while I check that for you. *(hold music plays for 30 seconds)*
+
+**Agent:** Thank you for your patience, Mark. I see that your claim is currently under review. It was submitted on September 5th, and we expect to have a decision within the next 7 to 10 business days.
+
+**Member:** Okay, that sounds reasonable. Can you tell me why it’s under review? 
+
+**Agent:** Certainly! The review process is standard and often involves confirming that all required documentation has been received and that the services billed are covered under your plan. If there’s anything specific we need from you, we’ll notify you directly.
+
+**Member:** I see. So, it’s just a matter of processing then?
+
+**Agent:** Exactly! Once the review is complete, you’ll receive a notification via mail and your account will be updated online as well.
+
+**Member:**"
+8d24ed44-3f15-45a3-84b8-9afa1d884ae8,2025-06-11 21:03:31,2025-06-11 21:08:18,287,0,179,108,"**Customer Service Call Transcript**
+
+**Agent:** Thank you for calling United Health Insurance. My name is Sarah. How can I assist you today?
+
+**Customer:** Hi Sarah, this is John Smith. I'm calling about a billing issue I noticed on my last statement.
+
+**Agent:** Of course, John! I’d be happy to help you with that. For verification purposes, can you please provide your date of birth and the last four digits of your Social Security number?
+
+**Customer:** Sure, my date of birth is April 15, 1985, and the last four digits of my Social Security number are 1234.
+
+**Agent:** Thank you, John. One moment while I pull up your account. *[pause]*
+
+**Agent:** Thank you for holding, John. I have your account in front of me. Could you please specify what issue you are experiencing with your billing statement?
+
+**Customer:** Yes, I was charged a copay of $100 for a doctor’s visit, but my plan says it should only be $20.
+
+**Agent:** I understand your concern. Let me take a closer look at the details regarding that visit. Can you provide me with the date of the appointment?
+
+**Customer:** It was on October 1st.
+
+**Agent:** Thank you. Give me a moment to check the claim for that date. *[pause]* 
+
+**Agent:** I see the claim here. It looks like there was an error in processing the claim that resulted in the higher copay being applied. I apologize for the inconvenience.
+
+**Customer:** So, what does this mean for my bill? Will I be charged the correct amount?
+
+**Agent:** Yes, exactly. We will adjust the copay to reflect the $20 amount as stated in your plan. Additionally, you will receive a corrected bill in the mail within the next 7 to 10 business days.
+
+**Customer:** That’s great to hear! I appreciate your help with this.
+
+**"
+a22374c1-0cfb-4ec7-b7d0-3efc5b900ff7,2025-06-06 11:30:31,2025-06-06 11:34:12,221,1,93,104,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthyLife Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Smith, and I’m calling to check the status of a claim I submitted last month.
+
+**Agent:** Absolutely, John. I’d be happy to help you with that. Before we proceed, can I please have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. One moment while I verify your information.  *(short pause)*  Thank you for your patience. I see your information is verified. Can you please tell me the specific claim you are inquiring about? 
+
+**Member:** Yes, it’s claim number 987654321 for a doctor’s visit I had on September 15th.
+
+**Agent:** Great, let me pull up the details for that claim.  *(short pause)*  Thank you for holding, John. I have the information you need.
+
+**Member:** No problem. 
+
+**Agent:** The claim you’re inquiring about is currently under review. We received it on September 17th, and it's typically processed within 30 days. However, due to a high volume of claims, it's currently taking a bit longer.
+
+**Member:** Oh, I see. Is there an estimated timeline for when I might hear back?
+
+**Agent:** Yes, I can provide that for you. The latest update suggests that you should receive a decision within the next 10 business days. We appreciate your patience during this time.
+
+**Member:** Thank you for the update. I really appreciate it. 
+
+**Agent:** You’re welcome, John! If you have any further questions or need assistance in the meantime, feel free to reach out.
+
+**Member:** Will do! Just to confirm, I should expect an update by the"
+b6ac81ae-7c06-4f57-a15a-e3291facbb07,2025-06-22 14:15:31,2025-06-22 14:18:58,207,0,131,76,"**Transcript: Customer Service Call**
+
+**Customer Service Agent (CSA):** Thank you for calling HealthSecure Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. My name is John Miller, and I’m calling about a billing issue I noticed on my recent statement.
+
+**CSA:** Hi, John! I’d be happy to help you with that. First, I need to verify some information to access your account. Can you please provide me with your member ID?
+
+**Member:** Sure, it’s 12345678.
+
+**CSA:** Thank you, John. I also need to confirm the last four digits of your Social Security number.
+
+**Member:** That would be 1234.
+
+**CSA:** Great, thank you for that information. Just a moment while I pull up your account… *[HOLD]*
+
+**[3 minutes later]**
+
+**CSA:** Thank you for holding, John. I appreciate your patience. I see your account now. Can you tell me specifically what the billing issue is?
+
+**Member:** Yes, I received my bill yesterday, and it shows a charge for a service I didn’t receive. It’s for a specialist visit that I never went to.
+
+**CSA:** I’m sorry to hear that, John. Let me look into that for you. Could you please give me the date of the service listed on the bill?
+
+**Member:** It says October 5th.
+
+**CSA:** Thank you. I’m checking on that now… Okay, I see the charge you’re referencing. It looks like there was a mistake in our billing system. This charge should not have been applied to your account.
+
+**Member:** Oh, really? I thought I might have missed an appointment or something.
+
+**CSA:** No worries, John. It happens! I will remove that charge from your account right now. You will see a revised statement within the next 7 to 10 business days.
+
+**Member"
+0db6bcba-c4f2-40be-bdb5-130c79f53516,2025-05-24 18:49:31,2025-05-24 18:53:21,230,0,150,80,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. This is John Davis. I’m calling to check the status of my claim. I submitted it a couple of weeks ago.
+
+**Agent:** Hi, John! I’d be happy to help you with that. Can I please have your member ID or the last four digits of your Social Security number for verification?
+
+**Member:** Sure, my member ID is 123456789.
+
+**Agent:** Thank you, John. Please hold for just a moment while I pull up your account. *[Hold]*
+
+**Agent:** Thanks for your patience. I’ve located your account. Can you confirm your date of birth for me?
+
+**Member:** Yes, it’s June 15, 1985.
+
+**Agent:** Great, thank you! I see that your claim was submitted on September 15th, and it’s currently being reviewed. 
+
+**Member:** Okay, that’s good to know. Do you have any idea when I might hear back about it?
+
+**Agent:** Typically, claims are processed within 14 business days. Since you submitted yours two weeks ago, it should be finalized shortly. I can see that it’s currently with the claims adjuster, so hopefully, you’ll receive an update by the end of this week.
+
+**Member:** That sounds promising. Is there anything I can do to expedite the process?
+
+**Agent:** Unfortunately, there’s not much you can do to expedite it at this point, as it’s in the review stage. However, I recommend checking your online member portal regularly for updates. You can also call us back if you don’t hear anything by the end of this week.
+
+**Member:** Alright, I’ll keep an eye on that. Just to clarify, what happens if my claim is denied?
+
+**Agent:** If your claim is denied, you"
+1d84c0d9-50c6-4e14-b1c7-2efc54a9398d,2025-06-02 14:19:31,2025-06-02 14:24:06,275,0,147,128,"**Customer Service Call Transcript: U.S. Health Insurance Member**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi, Sarah. I’m calling because I noticed a discrepancy on my latest billing statement. 
+
+**Agent:** I’d be happy to help you with that. Can I please have your name and member ID for verification?
+
+**Member:** Sure! My name is Emily Johnson, and my member ID is 123456789.
+
+**Agent:** Thank you, Emily. One moment while I pull up your account.  [*pause*]  Alright, I have your account here. I see that you were billed for a service that you didn’t receive. Can you tell me which service you’re referring to?
+
+**Member:** Yes, I was charged for a physical therapy session on October 5th, but I never attended that appointment.
+
+**Agent:** I understand. Let me check the details regarding that charge. Please hold for just a moment while I review this.  [*on hold for 1 minute*]
+
+**Agent:** Thank you for your patience, Emily. I see the charge for the physical therapy session you mentioned. It looks like there was a clerical error when your provider submitted the billing information. 
+
+**Member:** Oh, I see. So what happens now?
+
+**Agent:** We can initiate a correction right away. I will process a reversal for that charge, and you won’t be responsible for the cost of that session. You should see the adjustment reflected on your next billing statement.
+
+**Member:** That sounds great! How long will it take for the reversal to be completed?
+
+**Agent:** The reversal should be processed within 5 to 7 business days. You will receive a confirmation email once it’s completed. 
+
+**Member:** Perfect! Thank you for resolving this so quickly.
+
+**Agent:** You’re very welcome, Emily! Is there anything else"
+a501257d-5f79-4c4b-a598-ad7442170d52,2025-06-14 22:08:31,2025-06-14 22:13:07,276,1,151,107,"**Transcript of Customer Service Call**
+
+**Agent:** Thank you for calling HealthFirst Insurance. My name is Sarah. How can I assist you today?
+
+**Member:** Hi Sarah, my name is John Smith. I’m a member of HealthFirst, and I need help with finding a provider.
+
+**Agent:** Hi John! I’d be happy to help you with that. For verification purposes, could you please provide me with your member ID number?
+
+**Member:** Sure, my member ID is 123-456-789.
+
+**Agent:** Thank you, John. Can you also confirm your date of birth?
+
+**Member:** Yes, it's January 15, 1985.
+
+**Agent:** Great, thank you! Just a moment while I verify your information. *[HOLD]*
+
+**Agent:** Thank you for holding, John. I have your information verified. How can I assist you with the provider lookup?
+
+**Member:** I’m looking for a primary care physician in the Denver area. 
+
+**Agent:** Absolutely! Let me check our network for primary care providers in Denver. *[Pause]* Okay, I found several options for you. Would you prefer a specific gender or any specialties?
+
+**Member:** I prefer a male doctor, and I’d like someone who has experience with sports medicine.
+
+**Agent:** Great choice! I found a male primary care physician who specializes in sports medicine. His name is Dr. Michael Johnson, and his office is located at 123 Wellness Ave, Denver, CO. Would you like me to provide you with his phone number?
+
+**Member:** Yes, please.
+
+**Agent:** His office number is 555-123-4567. You can call to schedule an appointment. Would you like directions to his office, or do you have that covered?
+
+**Member:** I can look up the directions online. Thanks for the info!
+
+**Agent:** You’re welcome! Is there anything else I can assist you with today?
+
+**Member:**"
+8bde291d-e987-4f52-96b5-89ae50bd4c65,2025-06-01 00:15:31,2025-06-01 00:19:27,236,3,130,7,"**Transcript of Customer Service Call: U.S. Health Insurance Member Inquiry**
+
+**Agent**: Thank you for calling HealthFirst Insurance. This is Sarah speaking. How can I assist you today?
+
+**Member**: Hi, Sarah! My name is John Thompson, and I'm calling to inquire about my benefits. I have a few questions regarding my coverage.
+
+**Agent**: Of course, John. I’d be happy to help you with that. Before we get started, could you please verify your date of birth and your member ID number?
+
+**Member**: Sure! My date of birth is May 12, 1985, and my member ID is 123456789.
+
+**Agent**: Thank you, John. Let me pull up your information. One moment, please. *[HOLD]*
+
+**Agent**: Thank you for holding, John. I have your account pulled up. What specific questions do you have about your benefits today?
+
+**Member**: I’d like to know what services are covered under my plan for preventative care. I’m due for my annual check-up and want to make sure I’m fully covered.
+
+**Agent**: Great question! Under your plan, annual check-ups are fully covered as part of preventative services. This includes a physical exam, screenings, and immunizations as recommended by your healthcare provider.
+
+**Member**: That’s good to know! Are there any specific tests or screenings that I should be aware of that might not be covered?
+
+**Agent**: Typically, standard screenings such as blood pressure checks, cholesterol tests, and vaccinations are included. However, if your doctor recommends additional tests based on your health history, those might require pre-authorization. It’s always a good idea to check with your provider beforehand.
+
+**Member**: Got it. And how does the billing work? Will I be charged anything for the check-up?
+
+**Agent**: As long as you see an in-network provider for your annual check-up"
